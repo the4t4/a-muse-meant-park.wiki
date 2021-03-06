@@ -1,0 +1,1903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.genmymodel.ecoreonline.graphic="http://com.genmymodel.ecoreonline.graphic/2.0" xmlns:com.genmymodel.graphic.uml="http://com.genmymodel.ecoreonline.graphic.uml/1.0" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
+  <uml:Model xmi:id="_96spEHOLEeuCM8KqVoRWiA" name="Uni project">
+    <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+      <eAnnotations xmi:id="_96spEHOLEeuCM8KqVoRWiA0" source="genmymodel">
+        <details xmi:id="_96spEHOLEeuCM8KqVoRWiA00" key="uuid" value="_96spEHOLEeuCM8KqVoRWiA"/>
+        <details xmi:id="_96spEHOLEeuCM8KqVoRWiA01" key="author" value="tim"/>
+        <details xmi:id="_96spEHOLEeuCM8KqVoRWiA02" key="company" value=""/>
+        <contents xsi:type="com.genmymodel.graphic.uml:UsecaseDiagram" xmi:id="_96spE3OLEeuCM8KqVoRWiA" name="usecase-diagram" width="1500" height="1149">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_96spE3OLEeuCM8KqVoRWiA0" source="genmymodel">
+              <details xmi:id="_96spE3OLEeuCM8KqVoRWiA00" key="uuid" value="_96spE3OLEeuCM8KqVoRWiA"/>
+            </eAnnotations>
+          </xmi:Extension>
+          <plane xmi:id="_96spEnOLEeuCM8KqVoRWiA" modelElement="_96spEHOLEeuCM8KqVoRWiA">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_96spEnOLEeuCM8KqVoRWiA0" source="genmymodel">
+                <details xmi:id="_96spEnOLEeuCM8KqVoRWiA00" key="uuid" value="_96spEnOLEeuCM8KqVoRWiA"/>
+              </eAnnotations>
+            </xmi:Extension>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:ActorWidget" xmi:id="_Xsdt8FW_EDm6lI9_1KaNMA" modelElement="_XsbRsFW_EDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_tuWbgVXlEDm6lI9_1KaNMA _tXZ7IVXlEDm6lI9_1KaNMA _j6_CAlX7EDm8Jtqeyef76w _uH-cd1XlEDm6lI9_1KaNMA _5WyPhVXrEDm6lI9_1KaNMA" x="586" y="429" width="40" height="80" minWidth="40" minHeight="80">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_Xsdt8FW_EDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_Xsdt8FW_EDm6lI9_1KaNMA00" key="uuid" value="_Xsdt8FW_EDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_bu2lUVW_EDm6lI9_1KaNMA" modelElement="_bu0JEVW_EDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_XYER1lXsEDm6lI9_1KaNMA _ohFy1VXtEDm6lI9_1KaNMA _pInF1lXtEDm6lI9_1KaNMA _pb51RlXtEDm6lI9_1KaNMA _DPIl8lXyEDmm8L7PqOXGKQ _EMcixlXyEDmm8L7PqOXGKQ" x="557" y="817" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="233" deltaX="406">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_bu2lUVW_EDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_bu2lUVW_EDm6lI9_1KaNMA00" key="uuid" value="_bu2lUVW_EDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_zB3Y0VW_EDm6lI9_1KaNMA" modelElement="_zB1joFW_EDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_odGu7VXmEDm6lI9_1KaNMA" x="634" y="289" width="100" height="55" minWidth="100" minHeight="55" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="309" deltaX="348">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_zB3Y0VW_EDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_zB3Y0VW_EDm6lI9_1KaNMA00" key="uuid" value="_zB3Y0VW_EDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:PackageWidget" xmi:id="_avOxC1XjEDm6lI9_1KaNMA" modelElement="_avNi4VXjEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_ua_7kVXkEDm6lI9_1KaNMA _xJ1gZFXkEDm6lI9_1KaNMA _zB3Y0VW_EDm6lI9_1KaNMA _TR2HgVXlEDm6lI9_1KaNMA _3WkS91XlEDm6lI9_1KaNMA _FKbEalXmEDm6lI9_1KaNMA _fZIAZFX7EDm8Jtqeyef76w _9Hlkd1XnEDm6lI9_1KaNMA" x="286" y="-20" width="640" height="416" minWidth="640" minHeight="416" color="#6ADAFF">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_avOxC1XjEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_avOxC1XjEDm6lI9_1KaNMA00" key="uuid" value="_avOxC1XjEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_ua_7kVXkEDm6lI9_1KaNMA" modelElement="_ua-GYVXkEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_tXZ7IFXlEDm6lI9_1KaNMA _MDLE5VXmEDm6lI9_1KaNMA" x="358" y="290" width="100" height="55" minWidth="100" minHeight="55" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="310" deltaX="72">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ua_7kVXkEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_ua_7kVXkEDm6lI9_1KaNMA00" key="uuid" value="_ua_7kVXkEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_xJ1gZFXkEDm6lI9_1KaNMA" modelElement="_xJ1gYVXkEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_JEpW71XpEDm6lI9_1KaNMA _odGu7lXmEDm6lI9_1KaNMA _-HmFblXmEDm6lI9_1KaNMA _tuWbgFXlEDm6lI9_1KaNMA" x="556" y="201" width="100" height="55" minWidth="100" minHeight="55" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="221" deltaX="270">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_xJ1gZFXkEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_xJ1gZFXkEDm6lI9_1KaNMA00" key="uuid" value="_xJ1gZFXkEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_TR2HgVXlEDm6lI9_1KaNMA" modelElement="_TR05YVXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_JkAMb1XpEDm6lI9_1KaNMA _uH-ceFXlEDm6lI9_1KaNMA" x="768" y="288" width="100" height="55" minWidth="100" minHeight="55" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="308" deltaX="482">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_TR2HgVXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_TR2HgVXlEDm6lI9_1KaNMA00" key="uuid" value="_TR2HgVXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationSegment" xmi:id="_tXZ7IlXlEDm6lI9_1KaNMA" modelElement="_tXYtAlXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_tXcXZFXlEDm6lI9_1KaNMA" sourceConnector="_tXZ7IFXlEDm6lI9_1KaNMA" targetConnector="_tXZ7IVXlEDm6lI9_1KaNMA" x="433" y="335" width="143" height="108">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tXZ7IlXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tXZ7IlXlEDm6lI9_1KaNMA00" key="uuid" value="_tXZ7IlXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_tXZ7IFXlEDm6lI9_1KaNMA" modelElement="_tXXe4lXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="443" y="345" targetSegments="_tXZ7IlXlEDm6lI9_1KaNMA" attachedElement="_ua_7kVXkEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tXZ7IFXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tXZ7IFXlEDm6lI9_1KaNMA00" key="uuid" value="_tXZ7IFXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_tXZ7IVXlEDm6lI9_1KaNMA" modelElement="_tXYF8lXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="586" y="453" sourceSegments="_tXZ7IlXlEDm6lI9_1KaNMA" attachedElement="_Xsdt8FW_EDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tXZ7IVXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tXZ7IVXlEDm6lI9_1KaNMA00" key="uuid" value="_tXZ7IVXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationNameWidget" xmi:id="_tXcXZFXlEDm6lI9_1KaNMA" modelElement="_tXYtAlXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="458" y="414" width="148" height="21" minHeight="21" refElement="_tXZ7IlXlEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="15" deltaX="-57" showName="false">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tXcXZFXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tXcXZFXlEDm6lI9_1KaNMA00" key="uuid" value="_tXcXZFXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationSegment" xmi:id="_tuWbglXlEDm6lI9_1KaNMA" modelElement="_tuVNaFXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_tuXpvFXlEDm6lI9_1KaNMA" sourceConnector="_tuWbgFXlEDm6lI9_1KaNMA" targetConnector="_tuWbgVXlEDm6lI9_1KaNMA" x="596" y="246" height="173">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tuWbglXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tuWbglXlEDm6lI9_1KaNMA00" key="uuid" value="_tuWbglXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_tuWbgFXlEDm6lI9_1KaNMA" modelElement="_tuVNYlXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="606" y="256" targetSegments="_tuWbglXlEDm6lI9_1KaNMA" attachedElement="_xJ1gZFXkEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tuWbgFXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tuWbgFXlEDm6lI9_1KaNMA00" key="uuid" value="_tuWbgFXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_tuWbgVXlEDm6lI9_1KaNMA" modelElement="_tuVNZVXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="606" y="429" sourceSegments="_tuWbglXlEDm6lI9_1KaNMA" attachedElement="_Xsdt8FW_EDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tuWbgVXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tuWbgVXlEDm6lI9_1KaNMA00" key="uuid" value="_tuWbgVXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationNameWidget" xmi:id="_tuXpvFXlEDm6lI9_1KaNMA" modelElement="_tuVNaFXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="549" y="358" width="135" height="21" minHeight="21" refElement="_tuWbglXlEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="15" deltaX="-57" showName="false">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_tuXpvFXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_tuXpvFXlEDm6lI9_1KaNMA00" key="uuid" value="_tuXpvFXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationSegment" xmi:id="_uH-ceVXlEDm6lI9_1KaNMA" modelElement="_uH91ZlXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_uIARrVXlEDm6lI9_1KaNMA" sourceConnector="_uH-cd1XlEDm6lI9_1KaNMA" targetConnector="_uH-ceFXlEDm6lI9_1KaNMA" x="616" y="333" width="154" height="111">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_uH-ceVXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_uH-ceVXlEDm6lI9_1KaNMA00" key="uuid" value="_uH-ceVXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_uH-cd1XlEDm6lI9_1KaNMA" modelElement="_uH91YFXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="626" y="454" targetSegments="_uH-ceVXlEDm6lI9_1KaNMA" attachedElement="_Xsdt8FW_EDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_uH-cd1XlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_uH-cd1XlEDm6lI9_1KaNMA00" key="uuid" value="_uH-cd1XlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_uH-ceFXlEDm6lI9_1KaNMA" modelElement="_uH91Y1XlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="780" y="343" sourceSegments="_uH-ceVXlEDm6lI9_1KaNMA" attachedElement="_TR2HgVXlEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_uH-ceFXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_uH-ceFXlEDm6lI9_1KaNMA00" key="uuid" value="_uH-ceFXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationNameWidget" xmi:id="_uIARrVXlEDm6lI9_1KaNMA" modelElement="_uH91ZlXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="643" y="414" width="139" height="21" minHeight="21" refElement="_uH-ceVXlEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="15" deltaX="-60" showName="false">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_uIARrVXlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_uIARrVXlEDm6lI9_1KaNMA00" key="uuid" value="_uIARrVXlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_3WkS91XlEDm6lI9_1KaNMA" modelElement="_3WjE0VXlEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_NuTJ9VXmEDm6lI9_1KaNMA _nBsullXrEDm6lI9_1KaNMA _-HmFbVXmEDm6lI9_1KaNMA" x="343" y="62" width="131" height="80" minWidth="131" minHeight="80" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="82" deltaX="57">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_3WkS91XlEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_3WkS91XlEDm6lI9_1KaNMA00" key="uuid" value="_3WkS91XlEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_FKbEalXmEDm6lI9_1KaNMA" modelElement="_FKbEYVXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_MDLE5lXmEDm6lI9_1KaNMA _NuTJ9FXmEDm6lI9_1KaNMA" x="358" y="188" width="100" height="55" minWidth="100" minHeight="55" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="208" deltaX="72">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_FKbEalXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_FKbEalXmEDm6lI9_1KaNMA00" key="uuid" value="_FKbEalXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_MDLE51XmEDm6lI9_1KaNMA" modelElement="_MDLE4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_MDNhJlXmEDm6lI9_1KaNMA" sourceConnector="_MDLE5VXmEDm6lI9_1KaNMA" targetConnector="_MDLE5lXmEDm6lI9_1KaNMA" x="398" y="233" height="47">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_MDLE51XmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_MDLE51XmEDm6lI9_1KaNMA00" key="uuid" value="_MDLE51XmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_MDLE5VXmEDm6lI9_1KaNMA" modelElement="_MDLE4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="408" y="290" targetSegments="_MDLE51XmEDm6lI9_1KaNMA" attachedElement="_ua_7kVXkEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_MDLE5VXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_MDLE5VXmEDm6lI9_1KaNMA00" key="uuid" value="_MDLE5VXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_MDLE5lXmEDm6lI9_1KaNMA" modelElement="_MDLE4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="408" y="243" sourceSegments="_MDLE51XmEDm6lI9_1KaNMA" attachedElement="_FKbEalXmEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_MDLE5lXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_MDLE5lXmEDm6lI9_1KaNMA00" key="uuid" value="_MDLE5lXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_MDNhJlXmEDm6lI9_1KaNMA" modelElement="_MDLE4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="321" y="255" width="77" height="21" minHeight="21" refElement="_MDLE51XmEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-12" deltaX="-87" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_MDNhJlXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_MDNhJlXmEDm6lI9_1KaNMA00" key="uuid" value="_MDNhJlXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_NuTJ9lXmEDm6lI9_1KaNMA" modelElement="_NuSi4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_NuU_NlXmEDm6lI9_1KaNMA" sourceConnector="_NuTJ9FXmEDm6lI9_1KaNMA" targetConnector="_NuTJ9VXmEDm6lI9_1KaNMA" x="398" y="132" height="46">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_NuTJ9lXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_NuTJ9lXmEDm6lI9_1KaNMA00" key="uuid" value="_NuTJ9lXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_NuTJ9FXmEDm6lI9_1KaNMA" modelElement="_NuSi4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="408" y="188" targetSegments="_NuTJ9lXmEDm6lI9_1KaNMA" attachedElement="_FKbEalXmEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_NuTJ9FXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_NuTJ9FXmEDm6lI9_1KaNMA00" key="uuid" value="_NuTJ9FXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_NuTJ9VXmEDm6lI9_1KaNMA" modelElement="_NuSi4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="408" y="142" sourceSegments="_NuTJ9lXmEDm6lI9_1KaNMA" attachedElement="_3WkS91XlEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_NuTJ9VXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_NuTJ9VXmEDm6lI9_1KaNMA00" key="uuid" value="_NuTJ9VXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_NuU_NlXmEDm6lI9_1KaNMA" modelElement="_NuSi4lXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="319" y="154" width="80" height="21" minHeight="21" refElement="_NuTJ9lXmEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-11" deltaX="-89">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_NuU_NlXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_NuU_NlXmEDm6lI9_1KaNMA00" key="uuid" value="_NuU_NlXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_odGu71XmEDm6lI9_1KaNMA" modelElement="_odGu4VXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_odJLN1XmEDm6lI9_1KaNMA" sourceConnector="_odGu7VXmEDm6lI9_1KaNMA" targetConnector="_odGu7lXmEDm6lI9_1KaNMA" x="619" y="246" width="30" height="33">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_odGu71XmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_odGu71XmEDm6lI9_1KaNMA00" key="uuid" value="_odGu71XmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_odGu7VXmEDm6lI9_1KaNMA" modelElement="_odGu4VXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="659" y="289" targetSegments="_odGu71XmEDm6lI9_1KaNMA" attachedElement="_zB3Y0VW_EDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_odGu7VXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_odGu7VXmEDm6lI9_1KaNMA00" key="uuid" value="_odGu7VXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_odGu7lXmEDm6lI9_1KaNMA" modelElement="_odGu4VXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="629" y="256" sourceSegments="_odGu71XmEDm6lI9_1KaNMA" attachedElement="_xJ1gZFXkEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_odGu7lXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_odGu7lXmEDm6lI9_1KaNMA00" key="uuid" value="_odGu7lXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_odJLN1XmEDm6lI9_1KaNMA" modelElement="_odGu4VXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="650" y="249" width="89" height="21" minHeight="21" refElement="_odGu71XmEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-24" deltaX="6">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_odJLN1XmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_odJLN1XmEDm6lI9_1KaNMA00" key="uuid" value="_odJLN1XmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_-HmFb1XmEDm6lI9_1KaNMA" modelElement="_-HmFYVXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_-Hn6rVXmEDm6lI9_1KaNMA" sourceConnector="_-HmFbVXmEDm6lI9_1KaNMA" targetConnector="_-HmFblXmEDm6lI9_1KaNMA" x="461" y="132" width="91" height="59">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-HmFb1XmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-HmFb1XmEDm6lI9_1KaNMA00" key="uuid" value="_-HmFb1XmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_-HmFbVXmEDm6lI9_1KaNMA" modelElement="_-HmFYVXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="471" y="142" targetSegments="_-HmFb1XmEDm6lI9_1KaNMA" attachedElement="_3WkS91XlEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-HmFbVXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-HmFbVXmEDm6lI9_1KaNMA00" key="uuid" value="_-HmFbVXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_-HmFblXmEDm6lI9_1KaNMA" modelElement="_-HmFYVXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="562" y="201" sourceSegments="_-HmFb1XmEDm6lI9_1KaNMA" attachedElement="_xJ1gZFXkEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-HmFblXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-HmFblXmEDm6lI9_1KaNMA00" key="uuid" value="_-HmFblXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_-Hn6rVXmEDm6lI9_1KaNMA" modelElement="_-HmFYVXmEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="492" y="132" width="89" height="21" minHeight="21" refElement="_-HmFb1XmEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-40" deltaX="-25">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-Hn6rVXmEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-Hn6rVXmEDm6lI9_1KaNMA00" key="uuid" value="_-Hn6rVXmEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_9Hlkd1XnEDm6lI9_1KaNMA" modelElement="_9HkWUVXnEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_JEpW8FXpEDm6lI9_1KaNMA _JkAMcFXpEDm6lI9_1KaNMA _-MXeZVXrEDm6lI9_1KaNMA _nBsul1XrEDm6lI9_1KaNMA" x="764" y="63" width="109" height="79" minWidth="109" minHeight="79" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="83" deltaX="478">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_9Hlkd1XnEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_9Hlkd1XnEDm6lI9_1KaNMA00" key="uuid" value="_9Hlkd1XnEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_JEpW8VXpEDm6lI9_1KaNMA" modelElement="_JEpW4FXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_JErMKFXpEDm6lI9_1KaNMA" sourceConnector="_JEpW71XpEDm6lI9_1KaNMA" targetConnector="_JEpW8FXpEDm6lI9_1KaNMA" x="643" y="125" width="111" height="66">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JEpW8VXpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JEpW8VXpEDm6lI9_1KaNMA00" key="uuid" value="_JEpW8VXpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_JEpW71XpEDm6lI9_1KaNMA" modelElement="_JEpW4FXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="653" y="201" targetSegments="_JEpW8VXpEDm6lI9_1KaNMA" attachedElement="_xJ1gZFXkEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JEpW71XpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JEpW71XpEDm6lI9_1KaNMA00" key="uuid" value="_JEpW71XpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_JEpW8FXpEDm6lI9_1KaNMA" modelElement="_JEpW4FXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="764" y="135" sourceSegments="_JEpW8VXpEDm6lI9_1KaNMA" attachedElement="_9Hlkd1XnEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JEpW8FXpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JEpW8FXpEDm6lI9_1KaNMA00" key="uuid" value="_JEpW8FXpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_JErMKFXpEDm6lI9_1KaNMA" modelElement="_JEpW4FXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="649" y="135" width="80" height="21" minHeight="21" refElement="_JEpW8VXpEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-33" deltaX="-60">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JErMKFXpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JErMKFXpEDm6lI9_1KaNMA00" key="uuid" value="_JErMKFXpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_JkAMcVXpEDm6lI9_1KaNMA" modelElement="_Jj_lUlXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_JkCoslXpEDm6lI9_1KaNMA" sourceConnector="_JkAMb1XpEDm6lI9_1KaNMA" targetConnector="_JkAMcFXpEDm6lI9_1KaNMA" x="808" y="132" height="146">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JkAMcVXpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JkAMcVXpEDm6lI9_1KaNMA00" key="uuid" value="_JkAMcVXpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_JkAMb1XpEDm6lI9_1KaNMA" modelElement="_Jj_lUlXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="818" y="288" targetSegments="_JkAMcVXpEDm6lI9_1KaNMA" attachedElement="_TR2HgVXlEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JkAMb1XpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JkAMb1XpEDm6lI9_1KaNMA00" key="uuid" value="_JkAMb1XpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_JkAMcFXpEDm6lI9_1KaNMA" modelElement="_Jj_lUlXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="818" y="142" sourceSegments="_JkAMcVXpEDm6lI9_1KaNMA" attachedElement="_9Hlkd1XnEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JkAMcFXpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JkAMcFXpEDm6lI9_1KaNMA00" key="uuid" value="_JkAMcFXpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_JkCoslXpEDm6lI9_1KaNMA" modelElement="_Jj_lUlXpEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="821" y="207" width="80" height="21" minHeight="21" refElement="_JkAMcVXpEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-8" deltaX="3">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_JkCoslXpEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_JkCoslXpEDm6lI9_1KaNMA00" key="uuid" value="_JkCoslXpEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_nBsumFXrEDm6lI9_1KaNMA" modelElement="_nBqSUlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_nBvK7FXrEDm6lI9_1KaNMA" sourceConnector="_nBsullXrEDm6lI9_1KaNMA" targetConnector="_nBsul1XrEDm6lI9_1KaNMA" x="464" y="92" width="290">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_nBsumFXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_nBsumFXrEDm6lI9_1KaNMA00" key="uuid" value="_nBsumFXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_nBsullXrEDm6lI9_1KaNMA" modelElement="_nBqSUlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="474" y="102" targetSegments="_nBsumFXrEDm6lI9_1KaNMA" attachedElement="_3WkS91XlEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_nBsullXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_nBsullXrEDm6lI9_1KaNMA00" key="uuid" value="_nBsullXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_nBsul1XrEDm6lI9_1KaNMA" modelElement="_nBqSUlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="764" y="102" sourceSegments="_nBsumFXrEDm6lI9_1KaNMA" attachedElement="_9Hlkd1XnEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_nBsul1XrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_nBsul1XrEDm6lI9_1KaNMA00" key="uuid" value="_nBsul1XrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_nBvK7FXrEDm6lI9_1KaNMA" modelElement="_nBqSUlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="569" y="76" width="80" height="21" minHeight="21" refElement="_nBsumFXrEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-26" deltaX="-50">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_nBvK7FXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_nBvK7FXrEDm6lI9_1KaNMA00" key="uuid" value="_nBvK7FXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_-MXeZ1XrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_-MXeZVXrEDm6lI9_1KaNMA" targetConnector="_-02asFXrEDm6lI9_1KaNMA" x="863" y="92">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-MXeZ1XrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-MXeZ1XrEDm6lI9_1KaNMA00" key="uuid" value="_-MXeZ1XrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_-MXeZVXrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="873" y="102" targetSegments="_-MXeZ1XrEDm6lI9_1KaNMA" attachedElement="_9Hlkd1XnEDm6lI9_1KaNMA" straight="true">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-MXeZVXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-MXeZVXrEDm6lI9_1KaNMA00" key="uuid" value="_-MXeZVXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_-MXeZlXrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="656" y="560" sourceSegments="_-03BwlXrEDm6lI9_1KaNMA" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-MXeZlXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-MXeZlXrEDm6lI9_1KaNMA00" key="uuid" value="_-MXeZlXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_-MZToVXrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="1004" y="323" width="89" height="21" minHeight="21" refElement="_-03BwVXrEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-8">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-MZToVXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-MZToVXrEDm6lI9_1KaNMA00" key="uuid" value="_-MZToVXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:WaypointWidget" xmi:id="_-02asFXrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="1004" y="102" deltaY="-1" deltaX="294" targetSegments="_-03BwVXrEDm6lI9_1KaNMA" sourceSegments="_-MXeZ1XrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-02asFXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-02asFXrEDm6lI9_1KaNMA00" key="uuid" value="_-02asFXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:WaypointWidget" xmi:id="_-03BwFXrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="1004" y="560" deltaX="294" targetSegments="_-03BwlXrEDm6lI9_1KaNMA" sourceSegments="_-03BwVXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-03BwFXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-03BwFXrEDm6lI9_1KaNMA00" key="uuid" value="_-03BwFXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_-03BwVXrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_-MZToVXrEDm6lI9_1KaNMA" sourceConnector="_-02asFXrEDm6lI9_1KaNMA" targetConnector="_-03BwFXrEDm6lI9_1KaNMA" x="994" y="92">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-03BwVXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-03BwVXrEDm6lI9_1KaNMA00" key="uuid" value="_-03BwVXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_-03BwlXrEDm6lI9_1KaNMA" modelElement="_-MW3UlXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_-03BwFXrEDm6lI9_1KaNMA" targetConnector="_-MXeZlXrEDm6lI9_1KaNMA" x="646" y="550">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-03BwlXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_-03BwlXrEDm6lI9_1KaNMA00" key="uuid" value="_-03BwlXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_fZIAZFX7EDm8Jtqeyef76w" modelElement="_fZGyQFX7EDm8Jtqeyef76w" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_j6_CA1X7EDm8Jtqeyef76w" x="478" y="291" width="100" height="55" minWidth="100" minHeight="55" refElement="_avOxC1XjEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="311" deltaX="192">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_fZIAZFX7EDm8Jtqeyef76w0" source="genmymodel">
+                  <details xmi:id="_fZIAZFX7EDm8Jtqeyef76w00" key="uuid" value="_fZIAZFX7EDm8Jtqeyef76w"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationSegment" xmi:id="_j6_pEFX7EDm8Jtqeyef76w" modelElement="_j69z4lX7EDm8Jtqeyef76w" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_j7G93VX7EDm8Jtqeyef76w" sourceConnector="_j6_CAlX7EDm8Jtqeyef76w" targetConnector="_j6_CA1X7EDm8Jtqeyef76w" x="532" y="336" width="44" height="84">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_j6_pEFX7EDm8Jtqeyef76w0" source="genmymodel">
+                  <details xmi:id="_j6_pEFX7EDm8Jtqeyef76w00" key="uuid" value="_j6_pEFX7EDm8Jtqeyef76w"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_j6_CAlX7EDm8Jtqeyef76w" modelElement="_j68lwVX7EDm8Jtqeyef76w" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="586" y="430" targetSegments="_j6_pEFX7EDm8Jtqeyef76w" attachedElement="_Xsdt8FW_EDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_j6_CAlX7EDm8Jtqeyef76w0" source="genmymodel">
+                  <details xmi:id="_j6_CAlX7EDm8Jtqeyef76w00" key="uuid" value="_j6_CAlX7EDm8Jtqeyef76w"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_j6_CA1X7EDm8Jtqeyef76w" modelElement="_j69M0lX7EDm8Jtqeyef76w" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="542" y="346" sourceSegments="_j6_pEFX7EDm8Jtqeyef76w" attachedElement="_fZIAZFX7EDm8Jtqeyef76w">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_j6_CA1X7EDm8Jtqeyef76w0" source="genmymodel">
+                  <details xmi:id="_j6_CA1X7EDm8Jtqeyef76w00" key="uuid" value="_j6_CA1X7EDm8Jtqeyef76w"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationNameWidget" xmi:id="_j7G93VX7EDm8Jtqeyef76w" modelElement="_j69z4lX7EDm8Jtqeyef76w" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="519" y="403" width="105" height="21" minHeight="21" refElement="_j6_pEFX7EDm8Jtqeyef76w" constraintPosition="CENTER_POSITION" deltaY="15" deltaX="-45" showName="false">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_j7G93VX7EDm8Jtqeyef76w0" source="genmymodel">
+                  <details xmi:id="_j7G93VX7EDm8Jtqeyef76w00" key="uuid" value="_j7G93VX7EDm8Jtqeyef76w"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_DSE38FXAEDm6lI9_1KaNMA" modelElement="_DSB0oVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_UfJn8FXAEDm6lI9_1KaNMA _X6jT1lXsEDm6lI9_1KaNMA" x="930" y="647" width="100" height="50" minWidth="100" minHeight="50" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="63" deltaX="779">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_DSE38FXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_DSE38FXAEDm6lI9_1KaNMA00" key="uuid" value="_DSE38FXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_EqJeJlXAEDm6lI9_1KaNMA" modelElement="_EqI3EVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_UfJn8VXAEDm6lI9_1KaNMA" x="930" y="804" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="220" deltaX="779">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_EqJeJlXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_EqJeJlXAEDm6lI9_1KaNMA00" key="uuid" value="_EqJeJlXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_UfJn8lXAEDm6lI9_1KaNMA" modelElement="_UfHLsVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_UfK2HVXAEDm6lI9_1KaNMA" sourceConnector="_UfJn8FXAEDm6lI9_1KaNMA" targetConnector="_UfJn8VXAEDm6lI9_1KaNMA" x="463" y="687">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UfJn8lXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_UfJn8lXAEDm6lI9_1KaNMA00" key="uuid" value="_UfJn8lXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_UfJn8FXAEDm6lI9_1KaNMA" modelElement="_UfHLsVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="980" y="697" targetSegments="_UfJn8lXAEDm6lI9_1KaNMA" attachedElement="_DSE38FXAEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UfJn8FXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_UfJn8FXAEDm6lI9_1KaNMA00" key="uuid" value="_UfJn8FXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_UfJn8VXAEDm6lI9_1KaNMA" modelElement="_UfHLsVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="980" y="804" sourceSegments="_UfJn8lXAEDm6lI9_1KaNMA" attachedElement="_EqJeJlXAEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UfJn8VXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_UfJn8VXAEDm6lI9_1KaNMA00" key="uuid" value="_UfJn8VXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_UfK2HVXAEDm6lI9_1KaNMA" modelElement="_UfHLsVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="980" y="737" width="80" height="21" minHeight="21" refElement="_UfJn8lXAEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-14">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UfK2HVXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_UfK2HVXAEDm6lI9_1KaNMA00" key="uuid" value="_UfK2HVXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_zgs0cVXAEDm6lI9_1KaNMA" modelElement="_zgpxIVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_hORCFVXEEDm6lI9_1KaNMA _zIRpZFXsEDm6lI9_1KaNMA" x="172" y="633" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="49" deltaX="21">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_zgs0cVXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_zgs0cVXAEDm6lI9_1KaNMA00" key="uuid" value="_zgs0cVXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_5UjpcVXAEDm6lI9_1KaNMA" modelElement="_5UhNMVXAEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_hORCFlXEEDm6lI9_1KaNMA" x="172" y="736" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="152" deltaX="21">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_5UjpcVXAEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_5UjpcVXAEDm6lI9_1KaNMA00" key="uuid" value="_5UjpcVXAEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_hORCF1XEEDm6lI9_1KaNMA" modelElement="_hORCElXEEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_hOSQQFXEEDm6lI9_1KaNMA" sourceConnector="_hORCFVXEEDm6lI9_1KaNMA" targetConnector="_hORCFlXEEDm6lI9_1KaNMA" x="438" y="678">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_hORCF1XEEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_hORCF1XEEDm6lI9_1KaNMA00" key="uuid" value="_hORCF1XEEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_hORCFVXEEDm6lI9_1KaNMA" modelElement="_hORCElXEEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="222" y="688" targetSegments="_hORCF1XEEDm6lI9_1KaNMA" attachedElement="_zgs0cVXAEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_hORCFVXEEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_hORCFVXEEDm6lI9_1KaNMA00" key="uuid" value="_hORCFVXEEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_hORCFlXEEDm6lI9_1KaNMA" modelElement="_hORCElXEEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="222" y="736" sourceSegments="_hORCF1XEEDm6lI9_1KaNMA" attachedElement="_5UjpcVXAEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_hORCFlXEEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_hORCFlXEEDm6lI9_1KaNMA00" key="uuid" value="_hORCFlXEEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_hOSQQFXEEDm6lI9_1KaNMA" modelElement="_hORCElXEEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="221" y="692" width="77" height="21" minHeight="21" refElement="_hORCF1XEEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-20" deltaX="-1" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_hOSQQFXEEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_hOSQQFXEEDm6lI9_1KaNMA00" key="uuid" value="_hOSQQFXEEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_x0UkoVXgEDm6lI9_1KaNMA" modelElement="_x0SIYVXgEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_YaSj1lXsEDm6lI9_1KaNMA _3aK8YFXsEDm6lI9_1KaNMA _36NHVlXsEDm6lI9_1KaNMA" x="776" y="668" width="100" height="62" minWidth="100" minHeight="62" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="84" deltaX="625">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_x0UkoVXgEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_x0UkoVXgEDm6lI9_1KaNMA00" key="uuid" value="_x0UkoVXgEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_4FscEVXgEDm6lI9_1KaNMA" modelElement="_4Fqm4FXgEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_36NHVVXsEDm6lI9_1KaNMA" x="839" y="794" width="89" height="40" minWidth="89" minHeight="40" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="210" deltaX="688">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_4FscEVXgEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_4FscEVXgEDm6lI9_1KaNMA00" key="uuid" value="_4FscEVXgEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_8U_uEVXgEDm6lI9_1KaNMA" modelElement="_8U944VXgEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_3aKVVVXsEDm6lI9_1KaNMA" x="735" y="794" width="90" height="40" minWidth="90" minHeight="40" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="210" deltaX="584">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_8U_uEVXgEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_8U_uEVXgEDm6lI9_1KaNMA00" key="uuid" value="_8U_uEVXgEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:PackageWidget" xmi:id="_FqFt1VXkEDm6lI9_1KaNMA" modelElement="_FqD4oVXkEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_EqJeJlXAEDm6lI9_1KaNMA _zgs0cVXAEDm6lI9_1KaNMA _5UjpcVXAEDm6lI9_1KaNMA _x0UkoVXgEDm6lI9_1KaNMA _8U_uEVXgEDm6lI9_1KaNMA _4FscEVXgEDm6lI9_1KaNMA _bu2lUVW_EDm6lI9_1KaNMA _DSE38FXAEDm6lI9_1KaNMA _MzH2-FXtEDm6lI9_1KaNMA _W8rg7FXtEDm6lI9_1KaNMA _YUV3ZFXtEDm6lI9_1KaNMA _O5r-AVXxEDmm8L7PqOXGKQ _bkO-BlXxEDmm8L7PqOXGKQ _iQid8VXxEDmm8L7PqOXGKQ _3_wjcVXxEDmm8L7PqOXGKQ _5l1wcVXxEDmm8L7PqOXGKQ _ZrvV7FXyEDmm8L7PqOXGKQ _Cfh4gVXzEDmm8L7PqOXGKQ _Ms984lXzEDmm8L7PqOXGKQ _fi2dw1XzEDmm8L7PqOXGKQ _f_IXolhEEDmgQ8r-rlkPkg" x="151" y="584" width="911" height="540" minWidth="911" minHeight="540" color="#6ADAFF" showCustomProperties="true">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_FqFt1VXkEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_FqFt1VXkEDm6lI9_1KaNMA00" key="uuid" value="_FqFt1VXkEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:CommentWidget" xmi:id="_PEQlY1XoEDm6lI9_1KaNMA" modelElement="_PEQlYVXoEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="723" y="410" width="190" height="80" minWidth="190" minHeight="80">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_PEQlY1XoEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_PEQlY1XoEDm6lI9_1KaNMA00" key="uuid" value="_PEQlY1XoEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_zHhQ5FXrEDm6lI9_1KaNMA" modelElement="_zHgp0VXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_5WyPhlXrEDm6lI9_1KaNMA _-MXeZlXrEDm6lI9_1KaNMA _XYER1VXsEDm6lI9_1KaNMA _X6jT1VXsEDm6lI9_1KaNMA _YaSj1VXsEDm6lI9_1KaNMA _zIRpY1XsEDm6lI9_1KaNMA _SxiZVVXxEDmm8L7PqOXGKQ _HyF-UlXzEDmm8L7PqOXGKQ" x="556" y="532" width="100" height="55" minWidth="100" minHeight="55">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_zHhQ5FXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_zHhQ5FXrEDm6lI9_1KaNMA00" key="uuid" value="_zHhQ5FXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationSegment" xmi:id="_5WyPh1XrEDm6lI9_1KaNMA" modelElement="_5WxodVXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_5W0EyVXrEDm6lI9_1KaNMA" sourceConnector="_5WyPhVXrEDm6lI9_1KaNMA" targetConnector="_5WyPhlXrEDm6lI9_1KaNMA" x="596" y="499" height="23">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_5WyPh1XrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_5WyPh1XrEDm6lI9_1KaNMA00" key="uuid" value="_5WyPh1XrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_5WyPhVXrEDm6lI9_1KaNMA" modelElement="_5WwaUVXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="606" y="509" targetSegments="_5WyPh1XrEDm6lI9_1KaNMA" attachedElement="_Xsdt8FW_EDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_5WyPhVXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_5WyPhVXrEDm6lI9_1KaNMA00" key="uuid" value="_5WyPhVXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_5WyPhlXrEDm6lI9_1KaNMA" modelElement="_5WxoclXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="606" y="532" sourceSegments="_5WyPh1XrEDm6lI9_1KaNMA" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_5WyPhlXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_5WyPhlXrEDm6lI9_1KaNMA00" key="uuid" value="_5WyPhlXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:AssociationNameWidget" xmi:id="_5W0EyVXrEDm6lI9_1KaNMA" modelElement="_5WxodVXrEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="561" y="536" width="113" height="21" minHeight="21" refElement="_5WyPh1XrEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="15" deltaX="-45" showName="false">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_5W0EyVXrEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_5W0EyVXrEDm6lI9_1KaNMA00" key="uuid" value="_5W0EyVXrEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_XYER11XsEDm6lI9_1KaNMA" modelElement="_XYER0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_XYGHGVXsEDm6lI9_1KaNMA" sourceConnector="_XYER1VXsEDm6lI9_1KaNMA" targetConnector="_XYER1lXsEDm6lI9_1KaNMA" x="513" y="577" height="230">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_XYER11XsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_XYER11XsEDm6lI9_1KaNMA00" key="uuid" value="_XYER11XsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_XYER1VXsEDm6lI9_1KaNMA" modelElement="_XYER0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="606" y="587" targetSegments="_XYER11XsEDm6lI9_1KaNMA" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_XYER1VXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_XYER1VXsEDm6lI9_1KaNMA00" key="uuid" value="_XYER1VXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_XYER1lXsEDm6lI9_1KaNMA" modelElement="_XYER0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="606" y="817" sourceSegments="_XYER11XsEDm6lI9_1KaNMA" attachedElement="_bu2lUVW_EDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_XYER1lXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_XYER1lXsEDm6lI9_1KaNMA00" key="uuid" value="_XYER1lXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_XYGHGVXsEDm6lI9_1KaNMA" modelElement="_XYER0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="532" y="688" width="77" height="21" minHeight="21" refElement="_XYER11XsEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-14" deltaX="-74" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_XYGHGVXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_XYGHGVXsEDm6lI9_1KaNMA00" key="uuid" value="_XYGHGVXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_X6jT11XsEDm6lI9_1KaNMA" modelElement="_X6jT0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_X6lwGFXsEDm6lI9_1KaNMA" sourceConnector="_X6jT1VXsEDm6lI9_1KaNMA" targetConnector="_X6jT1lXsEDm6lI9_1KaNMA" x="624" y="564" width="274" height="83">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_X6jT11XsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_X6jT11XsEDm6lI9_1KaNMA00" key="uuid" value="_X6jT11XsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_X6jT1VXsEDm6lI9_1KaNMA" modelElement="_X6jT0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="656" y="574" targetSegments="_X6jT11XsEDm6lI9_1KaNMA" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_X6jT1VXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_X6jT1VXsEDm6lI9_1KaNMA00" key="uuid" value="_X6jT1VXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_X6jT1lXsEDm6lI9_1KaNMA" modelElement="_X6jT0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="930" y="657" sourceSegments="_X6jT11XsEDm6lI9_1KaNMA" attachedElement="_DSE38FXAEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_X6jT1lXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_X6jT1lXsEDm6lI9_1KaNMA00" key="uuid" value="_X6jT1lXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_X6lwGFXsEDm6lI9_1KaNMA" modelElement="_X6jT0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="864" y="614" width="77" height="21" minHeight="21" refElement="_X6jT11XsEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-2" deltaX="71" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_X6lwGFXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_X6lwGFXsEDm6lI9_1KaNMA00" key="uuid" value="_X6lwGFXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_YaSj11XsEDm6lI9_1KaNMA" modelElement="_YaSj0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_YaVAE1XsEDm6lI9_1KaNMA" sourceConnector="_YaSj1VXsEDm6lI9_1KaNMA" targetConnector="_YaSj1lXsEDm6lI9_1KaNMA" x="646" y="577" width="128" height="81">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_YaSj11XsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_YaSj11XsEDm6lI9_1KaNMA00" key="uuid" value="_YaSj11XsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_YaSj1VXsEDm6lI9_1KaNMA" modelElement="_YaSj0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="648" y="587" targetSegments="_YaSj11XsEDm6lI9_1KaNMA" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_YaSj1VXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_YaSj1VXsEDm6lI9_1KaNMA00" key="uuid" value="_YaSj1VXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_YaSj1lXsEDm6lI9_1KaNMA" modelElement="_YaSj0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="776" y="668" sourceSegments="_YaSj11XsEDm6lI9_1KaNMA" attachedElement="_x0UkoVXgEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_YaSj1lXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_YaSj1lXsEDm6lI9_1KaNMA00" key="uuid" value="_YaSj1lXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_YaVAE1XsEDm6lI9_1KaNMA" modelElement="_YaSj0lXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="725" y="622" width="77" height="21" minHeight="21" refElement="_YaSj11XsEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="-6" deltaX="13" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_YaVAE1XsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_YaVAE1XsEDm6lI9_1KaNMA00" key="uuid" value="_YaVAE1XsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_zIRpZVXsEDm6lI9_1KaNMA" modelElement="_zIRpYFXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_zIVTwFXsEDm6lI9_1KaNMA" sourceConnector="_zIRpY1XsEDm6lI9_1KaNMA" targetConnector="_zIRpZFXsEDm6lI9_1KaNMA" x="587" y="563" height="74">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_zIRpZVXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_zIRpZVXsEDm6lI9_1KaNMA00" key="uuid" value="_zIRpZVXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_zIRpY1XsEDm6lI9_1KaNMA" modelElement="_zIRpYFXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="556" y="573" targetSegments="_zIRpZVXsEDm6lI9_1KaNMA" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_zIRpY1XsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_zIRpY1XsEDm6lI9_1KaNMA00" key="uuid" value="_zIRpY1XsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_zIRpZFXsEDm6lI9_1KaNMA" modelElement="_zIRpYFXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="272" y="647" sourceSegments="_zIRpZVXsEDm6lI9_1KaNMA" attachedElement="_zgs0cVXAEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_zIRpZFXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_zIRpZFXsEDm6lI9_1KaNMA00" key="uuid" value="_zIRpZFXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_zIVTwFXsEDm6lI9_1KaNMA" modelElement="_zIRpYFXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="260" y="611" width="77" height="21" minHeight="21" refElement="_zIRpZVXsEDm6lI9_1KaNMA" constraintPosition="CENTER_POSITION" deltaY="1" deltaX="-154" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_zIVTwFXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_zIVTwFXsEDm6lI9_1KaNMA00" key="uuid" value="_zIVTwFXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_3aK8YVXsEDm6lI9_1KaNMA" modelElement="_3aKVUlXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_3aKVVVXsEDm6lI9_1KaNMA" targetConnector="_3aK8YFXsEDm6lI9_1KaNMA" x="715" y="720" height="64">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_3aK8YVXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_3aK8YVXsEDm6lI9_1KaNMA00" key="uuid" value="_3aK8YVXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_3aKVVVXsEDm6lI9_1KaNMA" modelElement="_3aKVUlXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="788" y="794" targetSegments="_3aK8YVXsEDm6lI9_1KaNMA" attachedElement="_8U_uEVXgEDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_3aKVVVXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_3aKVVVXsEDm6lI9_1KaNMA00" key="uuid" value="_3aKVVVXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_3aK8YFXsEDm6lI9_1KaNMA" modelElement="_3aKVUlXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="813" y="730" sourceSegments="_3aK8YVXsEDm6lI9_1KaNMA" attachedElement="_x0UkoVXgEDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_3aK8YFXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_3aK8YFXsEDm6lI9_1KaNMA00" key="uuid" value="_3aK8YFXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_36NHV1XsEDm6lI9_1KaNMA" modelElement="_36NHUlXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_36NHVVXsEDm6lI9_1KaNMA" targetConnector="_36NHVlXsEDm6lI9_1KaNMA" x="867" y="720" height="64">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_36NHV1XsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_36NHV1XsEDm6lI9_1KaNMA00" key="uuid" value="_36NHV1XsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_36NHVVXsEDm6lI9_1KaNMA" modelElement="_36NHUlXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="873" y="794" targetSegments="_36NHV1XsEDm6lI9_1KaNMA" attachedElement="_4FscEVXgEDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_36NHVVXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_36NHVVXsEDm6lI9_1KaNMA00" key="uuid" value="_36NHVVXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_36NHVlXsEDm6lI9_1KaNMA" modelElement="_36NHUlXsEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="841" y="730" sourceSegments="_36NHV1XsEDm6lI9_1KaNMA" attachedElement="_x0UkoVXgEDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_36NHVlXsEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_36NHVlXsEDm6lI9_1KaNMA00" key="uuid" value="_36NHVlXsEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_MzH2-FXtEDm6lI9_1KaNMA" modelElement="_MzGo0VXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_ohFy1FXtEDm6lI9_1KaNMA" x="771" y="850" width="110" height="50" minWidth="110" minHeight="50" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="266" deltaX="620">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_MzH2-FXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_MzH2-FXtEDm6lI9_1KaNMA00" key="uuid" value="_MzH2-FXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_W8rg7FXtEDm6lI9_1KaNMA" modelElement="_W8q50VXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_pInF1VXtEDm6lI9_1KaNMA _ho6n0lXyEDmm8L7PqOXGKQ" x="562" y="936" width="90" height="50" minWidth="90" minHeight="50" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="352" deltaX="411">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_W8rg7FXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_W8rg7FXtEDm6lI9_1KaNMA00" key="uuid" value="_W8rg7FXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_YUV3ZFXtEDm6lI9_1KaNMA" modelElement="_YUVQUVXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_pb51RVXtEDm6lI9_1KaNMA _fLI901XyEDmm8L7PqOXGKQ" x="410" y="911" width="100" height="50" minWidth="100" minHeight="50" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="327" deltaX="259">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_YUV3ZFXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_YUV3ZFXtEDm6lI9_1KaNMA00" key="uuid" value="_YUV3ZFXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_ohFy1lXtEDm6lI9_1KaNMA" modelElement="_ohFy0VXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_ohFy1FXtEDm6lI9_1KaNMA" targetConnector="_ohFy1VXtEDm6lI9_1KaNMA" x="306" y="841" height="16">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ohFy1lXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_ohFy1lXtEDm6lI9_1KaNMA00" key="uuid" value="_ohFy1lXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_ohFy1FXtEDm6lI9_1KaNMA" modelElement="_ohFy0VXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="771" y="867" targetSegments="_ohFy1lXtEDm6lI9_1KaNMA" attachedElement="_MzH2-FXtEDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ohFy1FXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_ohFy1FXtEDm6lI9_1KaNMA00" key="uuid" value="_ohFy1FXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_ohFy1VXtEDm6lI9_1KaNMA" modelElement="_ohFy0VXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="657" y="851" sourceSegments="_ohFy1lXtEDm6lI9_1KaNMA" attachedElement="_bu2lUVW_EDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ohFy1VXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_ohFy1VXtEDm6lI9_1KaNMA00" key="uuid" value="_ohFy1VXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_pInF11XtEDm6lI9_1KaNMA" modelElement="_pInF0lXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_pInF1VXtEDm6lI9_1KaNMA" targetConnector="_pInF1lXtEDm6lI9_1KaNMA" x="424" y="862" height="64">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_pInF11XtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_pInF11XtEDm6lI9_1KaNMA00" key="uuid" value="_pInF11XtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_pInF1VXtEDm6lI9_1KaNMA" modelElement="_pInF0lXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="607" y="936" targetSegments="_pInF11XtEDm6lI9_1KaNMA" attachedElement="_W8rg7FXtEDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_pInF1VXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_pInF1VXtEDm6lI9_1KaNMA00" key="uuid" value="_pInF1VXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_pInF1lXtEDm6lI9_1KaNMA" modelElement="_pInF0lXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="607" y="872" sourceSegments="_pInF11XtEDm6lI9_1KaNMA" attachedElement="_bu2lUVW_EDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_pInF1lXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_pInF1lXtEDm6lI9_1KaNMA00" key="uuid" value="_pInF1lXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_pb51R1XtEDm6lI9_1KaNMA" modelElement="_pb51QlXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_pb51RVXtEDm6lI9_1KaNMA" targetConnector="_pb51RlXtEDm6lI9_1KaNMA" x="485" y="862">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_pb51R1XtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_pb51R1XtEDm6lI9_1KaNMA00" key="uuid" value="_pb51R1XtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_pb51RVXtEDm6lI9_1KaNMA" modelElement="_pb51QlXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="500" y="911" targetSegments="_pb51R1XtEDm6lI9_1KaNMA" attachedElement="_YUV3ZFXtEDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_pb51RVXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_pb51RVXtEDm6lI9_1KaNMA00" key="uuid" value="_pb51RVXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_pb51RlXtEDm6lI9_1KaNMA" modelElement="_pb51QlXtEDm6lI9_1KaNMA" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="563" y="872" sourceSegments="_pb51R1XtEDm6lI9_1KaNMA" attachedElement="_bu2lUVW_EDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_pb51RlXtEDm6lI9_1KaNMA0" source="genmymodel">
+                  <details xmi:id="_pb51RlXtEDm6lI9_1KaNMA00" key="uuid" value="_pb51RlXtEDm6lI9_1KaNMA"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_O5r-AVXxEDmm8L7PqOXGKQ" modelElement="_O5qv4FXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_SxiZVlXxEDmm8L7PqOXGKQ _prdXYlXxEDmm8L7PqOXGKQ _rhivRlXxEDmm8L7PqOXGKQ _-t9cc1hEEDmgQ8r-rlkPkg" x="391" y="645" width="90" height="55" minWidth="90" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="61" deltaX="240">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_O5r-AVXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_O5r-AVXxEDmm8L7PqOXGKQ00" key="uuid" value="_O5r-AVXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_SxiZV1XxEDmm8L7PqOXGKQ" modelElement="_SxiZUlXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_Sxof91XxEDmm8L7PqOXGKQ" sourceConnector="_SxiZVVXxEDmm8L7PqOXGKQ" targetConnector="_SxiZVlXxEDmm8L7PqOXGKQ" x="464" y="577" width="87" height="58">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_SxiZV1XxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_SxiZV1XxEDmm8L7PqOXGKQ00" key="uuid" value="_SxiZV1XxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_SxiZVVXxEDmm8L7PqOXGKQ" modelElement="_SxiZUlXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="565" y="587" targetSegments="_SxiZV1XxEDmm8L7PqOXGKQ" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_SxiZVVXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_SxiZVVXxEDmm8L7PqOXGKQ00" key="uuid" value="_SxiZVVXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_SxiZVlXxEDmm8L7PqOXGKQ" modelElement="_SxiZUlXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="478" y="645" sourceSegments="_SxiZV1XxEDmm8L7PqOXGKQ" attachedElement="_O5r-AVXxEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_SxiZVlXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_SxiZVlXxEDmm8L7PqOXGKQ00" key="uuid" value="_SxiZVlXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_Sxof91XxEDmm8L7PqOXGKQ" modelElement="_SxiZUlXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="413" y="620" width="77" height="21" minHeight="21" refElement="_SxiZV1XxEDmm8L7PqOXGKQ" constraintPosition="CENTER_POSITION" deltaY="4" deltaX="-109" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_Sxof91XxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_Sxof91XxEDmm8L7PqOXGKQ00" key="uuid" value="_Sxof91XxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_bkO-BlXxEDmm8L7PqOXGKQ" modelElement="_bkNI0FXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_prdXYVXxEDmm8L7PqOXGKQ _O9HQBFXyEDmm8L7PqOXGKQ" x="287" y="723" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="139" deltaX="136">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_bkO-BlXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_bkO-BlXxEDmm8L7PqOXGKQ00" key="uuid" value="_bkO-BlXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_iQid8VXxEDmm8L7PqOXGKQ" modelElement="_iQid8FXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_rhivRVXxEDmm8L7PqOXGKQ" x="386" y="749" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="165" deltaX="235">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_iQid8VXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_iQid8VXxEDmm8L7PqOXGKQ00" key="uuid" value="_iQid8VXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_prdXY1XxEDmm8L7PqOXGKQ" modelElement="_prcwUVXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_prdXYVXxEDmm8L7PqOXGKQ" targetConnector="_prdXYlXxEDmm8L7PqOXGKQ" x="380" y="690" height="23">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_prdXY1XxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_prdXY1XxEDmm8L7PqOXGKQ00" key="uuid" value="_prdXY1XxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_prdXYVXxEDmm8L7PqOXGKQ" modelElement="_prcwUVXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="372" y="723" targetSegments="_prdXY1XxEDmm8L7PqOXGKQ" attachedElement="_bkO-BlXxEDmm8L7PqOXGKQ" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_prdXYVXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_prdXYVXxEDmm8L7PqOXGKQ00" key="uuid" value="_prdXYVXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_prdXYlXxEDmm8L7PqOXGKQ" modelElement="_prcwUVXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="401" y="700" sourceSegments="_prdXY1XxEDmm8L7PqOXGKQ" attachedElement="_O5r-AVXxEDmm8L7PqOXGKQ" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_prdXYlXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_prdXYlXxEDmm8L7PqOXGKQ00" key="uuid" value="_prdXYlXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_rhivR1XxEDmm8L7PqOXGKQ" modelElement="_rhivQlXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_rhivRVXxEDmm8L7PqOXGKQ" targetConnector="_rhivRlXxEDmm8L7PqOXGKQ" x="446" y="690" height="49">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_rhivR1XxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_rhivR1XxEDmm8L7PqOXGKQ00" key="uuid" value="_rhivR1XxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_rhivRVXxEDmm8L7PqOXGKQ" modelElement="_rhivQlXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="436" y="749" targetSegments="_rhivR1XxEDmm8L7PqOXGKQ" attachedElement="_iQid8VXxEDmm8L7PqOXGKQ" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_rhivRVXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_rhivRVXxEDmm8L7PqOXGKQ00" key="uuid" value="_rhivRVXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_rhivRlXxEDmm8L7PqOXGKQ" modelElement="_rhivQlXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="436" y="700" sourceSegments="_rhivR1XxEDmm8L7PqOXGKQ" attachedElement="_O5r-AVXxEDmm8L7PqOXGKQ" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_rhivRlXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_rhivRlXxEDmm8L7PqOXGKQ00" key="uuid" value="_rhivRlXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_3_wjcVXxEDmm8L7PqOXGKQ" modelElement="_3_vVUFXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_DPIl8VXyEDmm8L7PqOXGKQ" x="698" y="908" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="324" deltaX="547">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_3_wjcVXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_3_wjcVXxEDmm8L7PqOXGKQ00" key="uuid" value="_3_wjcVXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_5l1wcVXxEDmm8L7PqOXGKQ" modelElement="_5l1wcFXxEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_EMcixVXyEDmm8L7PqOXGKQ _O9HQA1XyEDmm8L7PqOXGKQ" x="328" y="847" width="109" height="55" minWidth="109" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="263" deltaX="177">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_5l1wcVXxEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_5l1wcVXxEDmm8L7PqOXGKQ00" key="uuid" value="_5l1wcVXxEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_DPIl81XyEDmm8L7PqOXGKQ" modelElement="_DPHX0lXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_DPIl8VXyEDmm8L7PqOXGKQ" targetConnector="_DPIl8lXyEDmm8L7PqOXGKQ" x="722" y="862" height="36">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_DPIl81XyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_DPIl81XyEDmm8L7PqOXGKQ00" key="uuid" value="_DPIl81XyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_DPIl8VXyEDmm8L7PqOXGKQ" modelElement="_DPHX0lXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="704" y="908" targetSegments="_DPIl81XyEDmm8L7PqOXGKQ" attachedElement="_3_wjcVXxEDmm8L7PqOXGKQ" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_DPIl8VXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_DPIl8VXyEDmm8L7PqOXGKQ00" key="uuid" value="_DPIl8VXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_DPIl8lXyEDmm8L7PqOXGKQ" modelElement="_DPHX0lXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="648" y="872" sourceSegments="_DPIl81XyEDmm8L7PqOXGKQ" attachedElement="_bu2lUVW_EDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_DPIl8lXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_DPIl8lXyEDmm8L7PqOXGKQ00" key="uuid" value="_DPIl8lXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_EMdJ0FXyEDmm8L7PqOXGKQ" modelElement="_EMciwlXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_EMcixVXyEDmm8L7PqOXGKQ" targetConnector="_EMcixlXyEDmm8L7PqOXGKQ" x="711" y="841">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_EMdJ0FXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_EMdJ0FXyEDmm8L7PqOXGKQ00" key="uuid" value="_EMdJ0FXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_EMcixVXyEDmm8L7PqOXGKQ" modelElement="_EMciwlXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="437" y="867" targetSegments="_EMdJ0FXyEDmm8L7PqOXGKQ" attachedElement="_5l1wcVXxEDmm8L7PqOXGKQ" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_EMcixVXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_EMcixVXyEDmm8L7PqOXGKQ00" key="uuid" value="_EMcixVXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_EMcixlXyEDmm8L7PqOXGKQ" modelElement="_EMciwlXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="557" y="851" sourceSegments="_EMdJ0FXyEDmm8L7PqOXGKQ" attachedElement="_bu2lUVW_EDm6lI9_1KaNMA" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_EMcixlXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_EMcixlXyEDmm8L7PqOXGKQ00" key="uuid" value="_EMcixlXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:DependencySegment" xmi:id="_O9HQBVXyEDmm8L7PqOXGKQ" modelElement="_O9Fa0FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_O9MIjlXyEDmm8L7PqOXGKQ" sourceConnector="_O9HQA1XyEDmm8L7PqOXGKQ" targetConnector="_O9HQBFXyEDmm8L7PqOXGKQ" x="356" y="768" height="69">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_O9HQBVXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_O9HQBVXyEDmm8L7PqOXGKQ00" key="uuid" value="_O9HQBVXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_O9HQA1XyEDmm8L7PqOXGKQ" modelElement="_O9Fa0FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="372" y="847" targetSegments="_O9HQBVXyEDmm8L7PqOXGKQ" attachedElement="_5l1wcVXxEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_O9HQA1XyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_O9HQA1XyEDmm8L7PqOXGKQ00" key="uuid" value="_O9HQA1XyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_O9HQBFXyEDmm8L7PqOXGKQ" modelElement="_O9Fa0FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="347" y="778" sourceSegments="_O9HQBVXyEDmm8L7PqOXGKQ" attachedElement="_bkO-BlXxEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_O9HQBFXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_O9HQBFXyEDmm8L7PqOXGKQ00" key="uuid" value="_O9HQBFXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:NamedLabelWidget" xmi:id="_O9MIjlXyEDmm8L7PqOXGKQ" modelElement="_O9Fa0FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="267" y="817" width="89" height="21" minHeight="21" refElement="_O9HQBVXyEDmm8L7PqOXGKQ" constraintPosition="CENTER_POSITION" deltaY="4" deltaX="-93">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_O9MIjlXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_O9MIjlXyEDmm8L7PqOXGKQ00" key="uuid" value="_O9MIjlXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_ZrvV7FXyEDmm8L7PqOXGKQ" modelElement="_Zruu0FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_fLI91FXyEDmm8L7PqOXGKQ _ho6n01XyEDmm8L7PqOXGKQ" x="410" y="1006" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="422" deltaX="259">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ZrvV7FXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_ZrvV7FXyEDmm8L7PqOXGKQ00" key="uuid" value="_ZrvV7FXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_fLI91VXyEDmm8L7PqOXGKQ" modelElement="_fLI90FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_fLN2UVXyEDmm8L7PqOXGKQ" sourceConnector="_fLI901XyEDmm8L7PqOXGKQ" targetConnector="_fLI91FXyEDmm8L7PqOXGKQ" x="391" y="951" height="45">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_fLI91VXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_fLI91VXyEDmm8L7PqOXGKQ00" key="uuid" value="_fLI91VXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_fLI901XyEDmm8L7PqOXGKQ" modelElement="_fLI90FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="460" y="961" targetSegments="_fLI91VXyEDmm8L7PqOXGKQ" attachedElement="_YUV3ZFXtEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_fLI901XyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_fLI901XyEDmm8L7PqOXGKQ00" key="uuid" value="_fLI901XyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_fLI91FXyEDmm8L7PqOXGKQ" modelElement="_fLI90FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="460" y="1006" sourceSegments="_fLI91VXyEDmm8L7PqOXGKQ" attachedElement="_ZrvV7FXyEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_fLI91FXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_fLI91FXyEDmm8L7PqOXGKQ00" key="uuid" value="_fLI91FXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_fLN2UVXyEDmm8L7PqOXGKQ" modelElement="_fLI90FXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="387" y="970" width="77" height="21" minHeight="21" refElement="_fLI91VXyEDmm8L7PqOXGKQ" constraintPosition="CENTER_POSITION" deltaY="-14" deltaX="-73" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_fLN2UVXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_fLN2UVXyEDmm8L7PqOXGKQ00" key="uuid" value="_fLN2UVXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_ho6n1FXyEDmm8L7PqOXGKQ" modelElement="_ho6AwlXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_ho9rIlXyEDmm8L7PqOXGKQ" sourceConnector="_ho6n0lXyEDmm8L7PqOXGKQ" targetConnector="_ho6n01XyEDmm8L7PqOXGKQ" x="391" y="973" width="52" height="26">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ho6n1FXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_ho6n1FXyEDmm8L7PqOXGKQ00" key="uuid" value="_ho6n1FXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_ho6n0lXyEDmm8L7PqOXGKQ" modelElement="_ho6AwlXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="562" y="983" targetSegments="_ho6n1FXyEDmm8L7PqOXGKQ" attachedElement="_W8rg7FXtEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ho6n0lXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_ho6n0lXyEDmm8L7PqOXGKQ00" key="uuid" value="_ho6n0lXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_ho6n01XyEDmm8L7PqOXGKQ" modelElement="_ho6AwlXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="510" y="1009" sourceSegments="_ho6n1FXyEDmm8L7PqOXGKQ" attachedElement="_ZrvV7FXyEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ho6n01XyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_ho6n01XyEDmm8L7PqOXGKQ00" key="uuid" value="_ho6n01XyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_ho9rIlXyEDmm8L7PqOXGKQ" modelElement="_ho6AwlXyEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="529" y="992" width="77" height="21" minHeight="21" refElement="_ho6n1FXyEDmm8L7PqOXGKQ" constraintPosition="CENTER_POSITION" deltaY="-4" deltaX="-7" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_ho9rIlXyEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_ho9rIlXyEDmm8L7PqOXGKQ00" key="uuid" value="_ho9rIlXyEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_Cfh4gVXzEDmm8L7PqOXGKQ" modelElement="_CfgDUVXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_HyF-U1XzEDmm8L7PqOXGKQ _UAemw1XzEDmm8L7PqOXGKQ" x="624" y="672" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="88" deltaX="473">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_Cfh4gVXzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_Cfh4gVXzEDmm8L7PqOXGKQ00" key="uuid" value="_Cfh4gVXzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_HyF-VFXzEDmm8L7PqOXGKQ" modelElement="_HyFXQlXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_HyJosFXzEDmm8L7PqOXGKQ" sourceConnector="_HyF-UlXzEDmm8L7PqOXGKQ" targetConnector="_HyF-U1XzEDmm8L7PqOXGKQ" x="612" y="577" width="41" height="85">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_HyF-VFXzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_HyF-VFXzEDmm8L7PqOXGKQ00" key="uuid" value="_HyF-VFXzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_HyF-UlXzEDmm8L7PqOXGKQ" modelElement="_HyFXQlXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="619" y="587" targetSegments="_HyF-VFXzEDmm8L7PqOXGKQ" attachedElement="_zHhQ5FXrEDm6lI9_1KaNMA">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_HyF-UlXzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_HyF-UlXzEDmm8L7PqOXGKQ00" key="uuid" value="_HyF-UlXzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_HyF-U1XzEDmm8L7PqOXGKQ" modelElement="_HyFXQlXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="660" y="672" sourceSegments="_HyF-VFXzEDmm8L7PqOXGKQ" attachedElement="_Cfh4gVXzEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_HyF-U1XzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_HyF-U1XzEDmm8L7PqOXGKQ00" key="uuid" value="_HyF-U1XzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_HyJosFXzEDmm8L7PqOXGKQ" modelElement="_HyFXQlXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="645" y="632" width="77" height="21" minHeight="21" refElement="_HyF-VFXzEDmm8L7PqOXGKQ" constraintPosition="CENTER_POSITION" deltaY="2" deltaX="5" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_HyJosFXzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_HyJosFXzEDmm8L7PqOXGKQ00" key="uuid" value="_HyJosFXzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_Ms984lXzEDmm8L7PqOXGKQ" modelElement="_Ms8uwVXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_UAemxFXzEDmm8L7PqOXGKQ" x="624" y="766" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="182" deltaX="473">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_Ms984lXzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_Ms984lXzEDmm8L7PqOXGKQ00" key="uuid" value="_Ms984lXzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:IncludeSegment" xmi:id="_UAemxVXzEDmm8L7PqOXGKQ" modelElement="_UAemwFXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" relativeNodes="_UAiRL1XzEDmm8L7PqOXGKQ" sourceConnector="_UAemw1XzEDmm8L7PqOXGKQ" targetConnector="_UAemxFXzEDmm8L7PqOXGKQ" x="674" y="717" height="39">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UAemxVXzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_UAemxVXzEDmm8L7PqOXGKQ00" key="uuid" value="_UAemxVXzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_UAemw1XzEDmm8L7PqOXGKQ" modelElement="_UAemwFXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="674" y="727" targetSegments="_UAemxVXzEDmm8L7PqOXGKQ" attachedElement="_Cfh4gVXzEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UAemw1XzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_UAemw1XzEDmm8L7PqOXGKQ00" key="uuid" value="_UAemw1XzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_UAemxFXzEDmm8L7PqOXGKQ" modelElement="_UAemwFXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="674" y="766" sourceSegments="_UAemxVXzEDmm8L7PqOXGKQ" attachedElement="_Ms984lXzEDmm8L7PqOXGKQ">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UAemxFXzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_UAemxFXzEDmm8L7PqOXGKQ00" key="uuid" value="_UAemxFXzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:StaticLabelWidget" xmi:id="_UAiRL1XzEDmm8L7PqOXGKQ" modelElement="_UAemwFXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="681" y="739" width="77" height="21" minHeight="21" refElement="_UAemxVXzEDmm8L7PqOXGKQ" constraintPosition="CENTER_POSITION" deltaY="-8" deltaX="7" value="« include »">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_UAiRL1XzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_UAiRL1XzEDmm8L7PqOXGKQ00" key="uuid" value="_UAiRL1XzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:CommentWidget" xmi:id="_fi2dw1XzEDmm8L7PqOXGKQ" modelElement="_fi2dwVXzEDmm8L7PqOXGKQ" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="256" y="954" width="110" height="80" minWidth="110" minHeight="80" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="370" deltaX="105">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_fi2dw1XzEDmm8L7PqOXGKQ0" source="genmymodel">
+                  <details xmi:id="_fi2dw1XzEDmm8L7PqOXGKQ00" key="uuid" value="_fi2dw1XzEDmm8L7PqOXGKQ"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:UseCaseWidget" xmi:id="_f_IXolhEEDmgQ8r-rlkPkg" modelElement="_f_F7YFhEEDmgQ8r-rlkPkg" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" anchors="_-t9cclhEEDmgQ8r-rlkPkg" x="491" y="724" width="100" height="55" minWidth="100" minHeight="55" refElement="_FqFt1VXkEDm6lI9_1KaNMA" constraintPosition="CONTAINED_POSITION" deltaY="140" deltaX="340">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_f_IXolhEEDmgQ8r-rlkPkg0" source="genmymodel">
+                  <details xmi:id="_f_IXolhEEDmgQ8r-rlkPkg00" key="uuid" value="_f_IXolhEEDmgQ8r-rlkPkg"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.graphic.uml:GeneralizationSegment" xmi:id="_-t9cdFhEEDmgQ8r-rlkPkg" modelElement="_-t81YVhEEDmgQ8r-rlkPkg" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" sourceConnector="_-t9cclhEEDmgQ8r-rlkPkg" targetConnector="_-t9cc1hEEDmgQ8r-rlkPkg" x="530" y="690" height="24">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-t9cdFhEEDmgQ8r-rlkPkg0" source="genmymodel">
+                  <details xmi:id="_-t9cdFhEEDmgQ8r-rlkPkg00" key="uuid" value="_-t9cdFhEEDmgQ8r-rlkPkg"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_-t9cclhEEDmgQ8r-rlkPkg" modelElement="_-t81YVhEEDmgQ8r-rlkPkg" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="503" y="724" targetSegments="_-t9cdFhEEDmgQ8r-rlkPkg" attachedElement="_f_IXolhEEDmgQ8r-rlkPkg" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-t9cclhEEDmgQ8r-rlkPkg0" source="genmymodel">
+                  <details xmi:id="_-t9cclhEEDmgQ8r-rlkPkg00" key="uuid" value="_-t9cclhEEDmgQ8r-rlkPkg"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+            <ownedDiagramElements xsi:type="com.genmymodel.ecoreonline.graphic:AnchorWidget" xmi:id="_-t9cc1hEEDmgQ8r-rlkPkg" modelElement="_-t81YVhEEDmgQ8r-rlkPkg" diagramElementParent="_96spEnOLEeuCM8KqVoRWiA" x="471" y="700" sourceSegments="_-t9cdFhEEDmgQ8r-rlkPkg" attachedElement="_O5r-AVXxEDmm8L7PqOXGKQ" orientation="VERTICAL">
+              <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+                <eAnnotations xmi:id="_-t9cc1hEEDmgQ8r-rlkPkg0" source="genmymodel">
+                  <details xmi:id="_-t9cc1hEEDmgQ8r-rlkPkg00" key="uuid" value="_-t9cc1hEEDmgQ8r-rlkPkg"/>
+                </eAnnotations>
+              </xmi:Extension>
+            </ownedDiagramElements>
+          </plane>
+        </contents>
+      </eAnnotations>
+    </xmi:Extension>
+    <ownedComment xmi:id="_PEQlYVXoEDm6lI9_1KaNMA" body="Free Play: the player starts with &quot;infinite&quot; money and is bounded only by the limit of their imagination.">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_PEQlYVXoEDm6lI9_1KaNMA0" source="genmymodel">
+          <details xmi:id="_PEQlYVXoEDm6lI9_1KaNMA00" key="uuid" value="_PEQlYVXoEDm6lI9_1KaNMA"/>
+        </eAnnotations>
+      </xmi:Extension>
+    </ownedComment>
+    <packageImport xmi:id="_96spEXOLEeuCM8KqVoRWiA" importingNamespace="_96spEHOLEeuCM8KqVoRWiA">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_96spEXOLEeuCM8KqVoRWiA0" source="genmymodel">
+          <details xmi:id="_96spEXOLEeuCM8KqVoRWiA00" key="uuid" value="_96spEXOLEeuCM8KqVoRWiA"/>
+        </eAnnotations>
+      </xmi:Extension>
+      <importedPackage href="http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#/"/>
+    </packageImport>
+    <packagedElement xsi:type="uml:Actor" xmi:id="_XsbRsFW_EDm6lI9_1KaNMA" name="The Player">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_XsbRsFW_EDm6lI9_1KaNMA0" source="genmymodel">
+          <details xmi:id="_XsbRsFW_EDm6lI9_1KaNMA00" key="uuid" value="_XsbRsFW_EDm6lI9_1KaNMA"/>
+        </eAnnotations>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xsi:type="uml:Package" xmi:id="_avNi4VXjEDm6lI9_1KaNMA" name="Game Menu">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_avNi4VXjEDm6lI9_1KaNMA0" source="genmymodel">
+          <details xmi:id="_avNi4VXjEDm6lI9_1KaNMA00" key="uuid" value="_avNi4VXjEDm6lI9_1KaNMA"/>
+        </eAnnotations>
+      </xmi:Extension>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_ua-GYVXkEDm6lI9_1KaNMA" name="New Game">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_ua-GYVXkEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_ua-GYVXkEDm6lI9_1KaNMA00" key="uuid" value="_ua-GYVXkEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <include xmi:id="_MDLE4lXmEDm6lI9_1KaNMA" addition="_FKbEYVXmEDm6lI9_1KaNMA" includingCase="_ua-GYVXkEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_MDLE4lXmEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_MDLE4lXmEDm6lI9_1KaNMA00" key="uuid" value="_MDLE4lXmEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </include>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_xJ1gYVXkEDm6lI9_1KaNMA" name="Continue">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_xJ1gYVXkEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_xJ1gYVXkEDm6lI9_1KaNMA00" key="uuid" value="_xJ1gYVXkEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_zB1joFW_EDm6lI9_1KaNMA" name="Load data">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_zB1joFW_EDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_zB1joFW_EDm6lI9_1KaNMA00" key="uuid" value="_zB1joFW_EDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_TR05YVXlEDm6lI9_1KaNMA" name="Free Play">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_TR05YVXlEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_TR05YVXlEDm6lI9_1KaNMA00" key="uuid" value="_TR05YVXlEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Association" xmi:id="_tXYtAlXlEDm6lI9_1KaNMA" name="New Game_The Player" memberEnd="_tXYF8lXlEDm6lI9_1KaNMA _tXXe4lXlEDm6lI9_1KaNMA" navigableOwnedEnd="_tXXe4lXlEDm6lI9_1KaNMA _tXYF8lXlEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_tXYtAlXlEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_tXYtAlXlEDm6lI9_1KaNMA00" key="uuid" value="_tXYtAlXlEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <ownedEnd xmi:id="_tXXe4lXlEDm6lI9_1KaNMA" name="new Game" type="_ua-GYVXkEDm6lI9_1KaNMA" owningAssociation="_tXYtAlXlEDm6lI9_1KaNMA" association="_tXYtAlXlEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_tXXe4lXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_tXXe4lXlEDm6lI9_1KaNMA00" key="uuid" value="_tXXe4lXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+          <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_tXYF8FXlEDm6lI9_1KaNMA">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tXYF8FXlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tXYF8FXlEDm6lI9_1KaNMA00" key="uuid" value="_tXYF8FXlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </lowerValue>
+          <upperValue xsi:type="uml:LiteralInteger" xmi:id="_tXYF8VXlEDm6lI9_1KaNMA" value="1">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tXYF8VXlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tXYF8VXlEDm6lI9_1KaNMA00" key="uuid" value="_tXYF8VXlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </upperValue>
+        </ownedEnd>
+        <ownedEnd xmi:id="_tXYF8lXlEDm6lI9_1KaNMA" name="the Player" type="_XsbRsFW_EDm6lI9_1KaNMA" owningAssociation="_tXYtAlXlEDm6lI9_1KaNMA" association="_tXYtAlXlEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_tXYF8lXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_tXYF8lXlEDm6lI9_1KaNMA00" key="uuid" value="_tXYF8lXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+          <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_tXYtAFXlEDm6lI9_1KaNMA">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tXYtAFXlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tXYtAFXlEDm6lI9_1KaNMA00" key="uuid" value="_tXYtAFXlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </lowerValue>
+          <upperValue xsi:type="uml:LiteralInteger" xmi:id="_tXYtAVXlEDm6lI9_1KaNMA" value="1">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tXYtAVXlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tXYtAVXlEDm6lI9_1KaNMA00" key="uuid" value="_tXYtAVXlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </upperValue>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Association" xmi:id="_tuVNaFXlEDm6lI9_1KaNMA" name="Continue_The Player" memberEnd="_tuVNZVXlEDm6lI9_1KaNMA _tuVNYlXlEDm6lI9_1KaNMA" navigableOwnedEnd="_tuVNYlXlEDm6lI9_1KaNMA _tuVNZVXlEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_tuVNaFXlEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_tuVNaFXlEDm6lI9_1KaNMA00" key="uuid" value="_tuVNaFXlEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <ownedEnd xmi:id="_tuVNYlXlEDm6lI9_1KaNMA" name="continue" type="_xJ1gYVXkEDm6lI9_1KaNMA" owningAssociation="_tuVNaFXlEDm6lI9_1KaNMA" association="_tuVNaFXlEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_tuVNYlXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_tuVNYlXlEDm6lI9_1KaNMA00" key="uuid" value="_tuVNYlXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+          <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_tuVNY1XlEDm6lI9_1KaNMA">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tuVNY1XlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tuVNY1XlEDm6lI9_1KaNMA00" key="uuid" value="_tuVNY1XlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </lowerValue>
+          <upperValue xsi:type="uml:LiteralInteger" xmi:id="_tuVNZFXlEDm6lI9_1KaNMA" value="1">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tuVNZFXlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tuVNZFXlEDm6lI9_1KaNMA00" key="uuid" value="_tuVNZFXlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </upperValue>
+        </ownedEnd>
+        <ownedEnd xmi:id="_tuVNZVXlEDm6lI9_1KaNMA" name="the Player" type="_XsbRsFW_EDm6lI9_1KaNMA" owningAssociation="_tuVNaFXlEDm6lI9_1KaNMA" association="_tuVNaFXlEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_tuVNZVXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_tuVNZVXlEDm6lI9_1KaNMA00" key="uuid" value="_tuVNZVXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+          <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_tuVNZlXlEDm6lI9_1KaNMA">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tuVNZlXlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tuVNZlXlEDm6lI9_1KaNMA00" key="uuid" value="_tuVNZlXlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </lowerValue>
+          <upperValue xsi:type="uml:LiteralInteger" xmi:id="_tuVNZ1XlEDm6lI9_1KaNMA" value="1">
+            <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+              <eAnnotations xmi:id="_tuVNZ1XlEDm6lI9_1KaNMA0" source="genmymodel">
+                <details xmi:id="_tuVNZ1XlEDm6lI9_1KaNMA00" key="uuid" value="_tuVNZ1XlEDm6lI9_1KaNMA"/>
+              </eAnnotations>
+            </xmi:Extension>
+          </upperValue>
+        </ownedEnd>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_3WjE0VXlEDm6lI9_1KaNMA" name="Create/Overwrite save file">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_3WjE0VXlEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_3WjE0VXlEDm6lI9_1KaNMA00" key="uuid" value="_3WjE0VXlEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_FKbEYVXmEDm6lI9_1KaNMA" name="Enter name">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_FKbEYVXmEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_FKbEYVXmEDm6lI9_1KaNMA00" key="uuid" value="_FKbEYVXmEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_NuSi4lXmEDm6lI9_1KaNMA" name="« invokes »" client="_FKbEYVXmEDm6lI9_1KaNMA" supplier="_3WjE0VXlEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_NuSi4lXmEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_NuSi4lXmEDm6lI9_1KaNMA00" key="uuid" value="_NuSi4lXmEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_odGu4VXmEDm6lI9_1KaNMA" name="« precedes »" client="_zB1joFW_EDm6lI9_1KaNMA" supplier="_xJ1gYVXkEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_odGu4VXmEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_odGu4VXmEDm6lI9_1KaNMA00" key="uuid" value="_odGu4VXmEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_-HmFYVXmEDm6lI9_1KaNMA" name="« precedes »" client="_3WjE0VXlEDm6lI9_1KaNMA" supplier="_xJ1gYVXkEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_-HmFYVXmEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_-HmFYVXmEDm6lI9_1KaNMA00" key="uuid" value="_-HmFYVXmEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_JEpW4FXpEDm6lI9_1KaNMA" name="« invokes »" client="_xJ1gYVXkEDm6lI9_1KaNMA" supplier="_9HkWUVXnEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_JEpW4FXpEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_JEpW4FXpEDm6lI9_1KaNMA00" key="uuid" value="_JEpW4FXpEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_Jj_lUlXpEDm6lI9_1KaNMA" name="« invokes »" client="_TR05YVXlEDm6lI9_1KaNMA" supplier="_9HkWUVXnEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_Jj_lUlXpEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_Jj_lUlXpEDm6lI9_1KaNMA00" key="uuid" value="_Jj_lUlXpEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_9HkWUVXnEDm6lI9_1KaNMA" name="Initialize/Load game state">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_9HkWUVXnEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_9HkWUVXnEDm6lI9_1KaNMA00" key="uuid" value="_9HkWUVXnEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_nBqSUlXrEDm6lI9_1KaNMA" name="« invokes »" client="_3WjE0VXlEDm6lI9_1KaNMA" supplier="_9HkWUVXnEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_nBqSUlXrEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_nBqSUlXrEDm6lI9_1KaNMA00" key="uuid" value="_nBqSUlXrEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_-MW3UlXrEDm6lI9_1KaNMA" name="« precedes »" client="_9HkWUVXnEDm6lI9_1KaNMA" supplier="_zHgp0VXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_-MW3UlXrEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_-MW3UlXrEDm6lI9_1KaNMA00" key="uuid" value="_-MW3UlXrEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_fZGyQFX7EDm8Jtqeyef76w" name="Exit">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_fZGyQFX7EDm8Jtqeyef76w0" source="genmymodel">
+            <details xmi:id="_fZGyQFX7EDm8Jtqeyef76w00" key="uuid" value="_fZGyQFX7EDm8Jtqeyef76w"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xsi:type="uml:Association" xmi:id="_uH91ZlXlEDm6lI9_1KaNMA" name="The Player_Free Play" memberEnd="_uH91Y1XlEDm6lI9_1KaNMA _uH91YFXlEDm6lI9_1KaNMA" navigableOwnedEnd="_uH91YFXlEDm6lI9_1KaNMA _uH91Y1XlEDm6lI9_1KaNMA">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_uH91ZlXlEDm6lI9_1KaNMA0" source="genmymodel">
+          <details xmi:id="_uH91ZlXlEDm6lI9_1KaNMA00" key="uuid" value="_uH91ZlXlEDm6lI9_1KaNMA"/>
+        </eAnnotations>
+      </xmi:Extension>
+      <ownedEnd xmi:id="_uH91YFXlEDm6lI9_1KaNMA" name="the Player" type="_XsbRsFW_EDm6lI9_1KaNMA" owningAssociation="_uH91ZlXlEDm6lI9_1KaNMA" association="_uH91ZlXlEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_uH91YFXlEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_uH91YFXlEDm6lI9_1KaNMA00" key="uuid" value="_uH91YFXlEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_uH91YVXlEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_uH91YVXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_uH91YVXlEDm6lI9_1KaNMA00" key="uuid" value="_uH91YVXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </lowerValue>
+        <upperValue xsi:type="uml:LiteralInteger" xmi:id="_uH91YlXlEDm6lI9_1KaNMA" value="1">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_uH91YlXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_uH91YlXlEDm6lI9_1KaNMA00" key="uuid" value="_uH91YlXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </upperValue>
+      </ownedEnd>
+      <ownedEnd xmi:id="_uH91Y1XlEDm6lI9_1KaNMA" name="free Play" type="_TR05YVXlEDm6lI9_1KaNMA" owningAssociation="_uH91ZlXlEDm6lI9_1KaNMA" association="_uH91ZlXlEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_uH91Y1XlEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_uH91Y1XlEDm6lI9_1KaNMA00" key="uuid" value="_uH91Y1XlEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_uH91ZFXlEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_uH91ZFXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_uH91ZFXlEDm6lI9_1KaNMA00" key="uuid" value="_uH91ZFXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </lowerValue>
+        <upperValue xsi:type="uml:LiteralInteger" xmi:id="_uH91ZVXlEDm6lI9_1KaNMA" value="1">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_uH91ZVXlEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_uH91ZVXlEDm6lI9_1KaNMA00" key="uuid" value="_uH91ZVXlEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </upperValue>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xsi:type="uml:Association" xmi:id="_j69z4lX7EDm8Jtqeyef76w" name="The Player_Exit" memberEnd="_j69M0lX7EDm8Jtqeyef76w _j68lwVX7EDm8Jtqeyef76w" navigableOwnedEnd="_j68lwVX7EDm8Jtqeyef76w _j69M0lX7EDm8Jtqeyef76w">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_j69z4lX7EDm8Jtqeyef76w0" source="genmymodel">
+          <details xmi:id="_j69z4lX7EDm8Jtqeyef76w00" key="uuid" value="_j69z4lX7EDm8Jtqeyef76w"/>
+        </eAnnotations>
+      </xmi:Extension>
+      <ownedEnd xmi:id="_j68lwVX7EDm8Jtqeyef76w" name="the Player" type="_XsbRsFW_EDm6lI9_1KaNMA" owningAssociation="_j69z4lX7EDm8Jtqeyef76w" association="_j69z4lX7EDm8Jtqeyef76w">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_j68lwVX7EDm8Jtqeyef76w0" source="genmymodel">
+            <details xmi:id="_j68lwVX7EDm8Jtqeyef76w00" key="uuid" value="_j68lwVX7EDm8Jtqeyef76w"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_j69M0FX7EDm8Jtqeyef76w">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_j69M0FX7EDm8Jtqeyef76w0" source="genmymodel">
+              <details xmi:id="_j69M0FX7EDm8Jtqeyef76w00" key="uuid" value="_j69M0FX7EDm8Jtqeyef76w"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </lowerValue>
+        <upperValue xsi:type="uml:LiteralInteger" xmi:id="_j69M0VX7EDm8Jtqeyef76w" value="1">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_j69M0VX7EDm8Jtqeyef76w0" source="genmymodel">
+              <details xmi:id="_j69M0VX7EDm8Jtqeyef76w00" key="uuid" value="_j69M0VX7EDm8Jtqeyef76w"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </upperValue>
+      </ownedEnd>
+      <ownedEnd xmi:id="_j69M0lX7EDm8Jtqeyef76w" name="exit" type="_fZGyQFX7EDm8Jtqeyef76w" owningAssociation="_j69z4lX7EDm8Jtqeyef76w" association="_j69z4lX7EDm8Jtqeyef76w">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_j69M0lX7EDm8Jtqeyef76w0" source="genmymodel">
+            <details xmi:id="_j69M0lX7EDm8Jtqeyef76w00" key="uuid" value="_j69M0lX7EDm8Jtqeyef76w"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_j69z4FX7EDm8Jtqeyef76w">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_j69z4FX7EDm8Jtqeyef76w0" source="genmymodel">
+              <details xmi:id="_j69z4FX7EDm8Jtqeyef76w00" key="uuid" value="_j69z4FX7EDm8Jtqeyef76w"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </lowerValue>
+        <upperValue xsi:type="uml:LiteralInteger" xmi:id="_j69z4VX7EDm8Jtqeyef76w" value="1">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_j69z4VX7EDm8Jtqeyef76w0" source="genmymodel">
+              <details xmi:id="_j69z4VX7EDm8Jtqeyef76w00" key="uuid" value="_j69z4VX7EDm8Jtqeyef76w"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </upperValue>
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xsi:type="uml:Package" xmi:id="_FqD4oVXkEDm6lI9_1KaNMA" name="In-game UI">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_FqD4oVXkEDm6lI9_1KaNMA0" source="genmymodel">
+          <details xmi:id="_FqD4oVXkEDm6lI9_1KaNMA00" key="uuid" value="_FqD4oVXkEDm6lI9_1KaNMA"/>
+        </eAnnotations>
+      </xmi:Extension>
+      <ownedComment xmi:id="_fi2dwVXzEDmm8L7PqOXGKQ" body="Rides and attractions are referred to as &quot;games&quot;">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_fi2dwVXzEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_fi2dwVXzEDmm8L7PqOXGKQ00" key="uuid" value="_fi2dwVXzEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </ownedComment>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_UfHLsVXAEDm6lI9_1KaNMA" name="« invokes »" client="_DSB0oVXAEDm6lI9_1KaNMA" supplier="_EqI3EVXAEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_UfHLsVXAEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_UfHLsVXAEDm6lI9_1KaNMA00" key="uuid" value="_UfHLsVXAEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_EqI3EVXAEDm6lI9_1KaNMA" name="Save data">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_EqI3EVXAEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_EqI3EVXAEDm6lI9_1KaNMA00" key="uuid" value="_EqI3EVXAEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_zgpxIVXAEDm6lI9_1KaNMA" name="Open park">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_zgpxIVXAEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_zgpxIVXAEDm6lI9_1KaNMA00" key="uuid" value="_zgpxIVXAEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <include xmi:id="_hORCElXEEDm6lI9_1KaNMA" addition="_5UhNMVXAEDm6lI9_1KaNMA" includingCase="_zgpxIVXAEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_hORCElXEEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_hORCElXEEDm6lI9_1KaNMA00" key="uuid" value="_hORCElXEEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </include>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_5UhNMVXAEDm6lI9_1KaNMA" name="Set entry fee">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_5UhNMVXAEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_5UhNMVXAEDm6lI9_1KaNMA00" key="uuid" value="_5UhNMVXAEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_x0SIYVXgEDm6lI9_1KaNMA" name="Control time speed">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_x0SIYVXgEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_x0SIYVXgEDm6lI9_1KaNMA00" key="uuid" value="_x0SIYVXgEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <include xmi:id="_X6jT0lXsEDm6lI9_1KaNMA" addition="_DSB0oVXAEDm6lI9_1KaNMA" includingCase="_x0SIYVXgEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_X6jT0lXsEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_X6jT0lXsEDm6lI9_1KaNMA00" key="uuid" value="_X6jT0lXsEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </include>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_8U944VXgEDm6lI9_1KaNMA" name="Slow down">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_8U944VXgEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_8U944VXgEDm6lI9_1KaNMA00" key="uuid" value="_8U944VXgEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_3aKVUlXsEDm6lI9_1KaNMA" general="_x0SIYVXgEDm6lI9_1KaNMA" specific="_8U944VXgEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_3aKVUlXsEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_3aKVUlXsEDm6lI9_1KaNMA00" key="uuid" value="_3aKVUlXsEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_4Fqm4FXgEDm6lI9_1KaNMA" name="Speed up">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_4Fqm4FXgEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_4Fqm4FXgEDm6lI9_1KaNMA00" key="uuid" value="_4Fqm4FXgEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_36NHUlXsEDm6lI9_1KaNMA" general="_x0SIYVXgEDm6lI9_1KaNMA" specific="_4Fqm4FXgEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_36NHUlXsEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_36NHUlXsEDm6lI9_1KaNMA00" key="uuid" value="_36NHUlXsEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_bu0JEVW_EDm6lI9_1KaNMA" name="Build">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_bu0JEVW_EDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_bu0JEVW_EDm6lI9_1KaNMA00" key="uuid" value="_bu0JEVW_EDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_DSB0oVXAEDm6lI9_1KaNMA" name="Exit to menu">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_DSB0oVXAEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_DSB0oVXAEDm6lI9_1KaNMA00" key="uuid" value="_DSB0oVXAEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_MzGo0VXtEDm6lI9_1KaNMA" name="Build gardens and paths">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_MzGo0VXtEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_MzGo0VXtEDm6lI9_1KaNMA00" key="uuid" value="_MzGo0VXtEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_ohFy0VXtEDm6lI9_1KaNMA" general="_bu0JEVW_EDm6lI9_1KaNMA" specific="_MzGo0VXtEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_ohFy0VXtEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_ohFy0VXtEDm6lI9_1KaNMA00" key="uuid" value="_ohFy0VXtEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_W8q50VXtEDm6lI9_1KaNMA" name="Build resteraunts">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_W8q50VXtEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_W8q50VXtEDm6lI9_1KaNMA00" key="uuid" value="_W8q50VXtEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_pInF0lXtEDm6lI9_1KaNMA" general="_bu0JEVW_EDm6lI9_1KaNMA" specific="_W8q50VXtEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_pInF0lXtEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_pInF0lXtEDm6lI9_1KaNMA00" key="uuid" value="_pInF0lXtEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+        <include xmi:id="_ho6AwlXyEDmm8L7PqOXGKQ" addition="_Zruu0FXyEDmm8L7PqOXGKQ" includingCase="_W8q50VXtEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_ho6AwlXyEDmm8L7PqOXGKQ0" source="genmymodel">
+              <details xmi:id="_ho6AwlXyEDmm8L7PqOXGKQ00" key="uuid" value="_ho6AwlXyEDmm8L7PqOXGKQ"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </include>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_YUVQUVXtEDm6lI9_1KaNMA" name="Build games">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_YUVQUVXtEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_YUVQUVXtEDm6lI9_1KaNMA00" key="uuid" value="_YUVQUVXtEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_pb51QlXtEDm6lI9_1KaNMA" general="_bu0JEVW_EDm6lI9_1KaNMA" specific="_YUVQUVXtEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_pb51QlXtEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_pb51QlXtEDm6lI9_1KaNMA00" key="uuid" value="_pb51QlXtEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+        <include xmi:id="_fLI90FXyEDmm8L7PqOXGKQ" addition="_Zruu0FXyEDmm8L7PqOXGKQ" includingCase="_YUVQUVXtEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_fLI90FXyEDmm8L7PqOXGKQ0" source="genmymodel">
+              <details xmi:id="_fLI90FXyEDmm8L7PqOXGKQ00" key="uuid" value="_fLI90FXyEDmm8L7PqOXGKQ"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </include>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_O5qv4FXxEDmm8L7PqOXGKQ" name="Hire employees">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_O5qv4FXxEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_O5qv4FXxEDmm8L7PqOXGKQ00" key="uuid" value="_O5qv4FXxEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_bkNI0FXxEDmm8L7PqOXGKQ" name="Hire security guards">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_bkNI0FXxEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_bkNI0FXxEDmm8L7PqOXGKQ00" key="uuid" value="_bkNI0FXxEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_prcwUVXxEDmm8L7PqOXGKQ" general="_O5qv4FXxEDmm8L7PqOXGKQ" specific="_bkNI0FXxEDmm8L7PqOXGKQ">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_prcwUVXxEDmm8L7PqOXGKQ0" source="genmymodel">
+              <details xmi:id="_prcwUVXxEDmm8L7PqOXGKQ00" key="uuid" value="_prcwUVXxEDmm8L7PqOXGKQ"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_iQid8FXxEDmm8L7PqOXGKQ" name="Hire repairmen">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_iQid8FXxEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_iQid8FXxEDmm8L7PqOXGKQ00" key="uuid" value="_iQid8FXxEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_rhivQlXxEDmm8L7PqOXGKQ" general="_O5qv4FXxEDmm8L7PqOXGKQ" specific="_iQid8FXxEDmm8L7PqOXGKQ">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_rhivQlXxEDmm8L7PqOXGKQ0" source="genmymodel">
+              <details xmi:id="_rhivQlXxEDmm8L7PqOXGKQ00" key="uuid" value="_rhivQlXxEDmm8L7PqOXGKQ"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_3_vVUFXxEDmm8L7PqOXGKQ" name="Build ATMs">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_3_vVUFXxEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_3_vVUFXxEDmm8L7PqOXGKQ00" key="uuid" value="_3_vVUFXxEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_DPHX0lXyEDmm8L7PqOXGKQ" general="_bu0JEVW_EDm6lI9_1KaNMA" specific="_3_vVUFXxEDmm8L7PqOXGKQ">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_DPHX0lXyEDmm8L7PqOXGKQ0" source="genmymodel">
+              <details xmi:id="_DPHX0lXyEDmm8L7PqOXGKQ00" key="uuid" value="_DPHX0lXyEDmm8L7PqOXGKQ"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_5l1wcFXxEDmm8L7PqOXGKQ" name="Build security buildings">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_5l1wcFXxEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_5l1wcFXxEDmm8L7PqOXGKQ00" key="uuid" value="_5l1wcFXxEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_EMciwlXyEDmm8L7PqOXGKQ" general="_bu0JEVW_EDm6lI9_1KaNMA" specific="_5l1wcFXxEDmm8L7PqOXGKQ">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_EMciwlXyEDmm8L7PqOXGKQ0" source="genmymodel">
+              <details xmi:id="_EMciwlXyEDmm8L7PqOXGKQ00" key="uuid" value="_EMciwlXyEDmm8L7PqOXGKQ"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Dependency" xmi:id="_O9Fa0FXyEDmm8L7PqOXGKQ" name="« precedes »" client="_5l1wcFXxEDmm8L7PqOXGKQ" supplier="_bkNI0FXxEDmm8L7PqOXGKQ">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_O9Fa0FXyEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_O9Fa0FXyEDmm8L7PqOXGKQ00" key="uuid" value="_O9Fa0FXyEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_Zruu0FXyEDmm8L7PqOXGKQ" name="Set fees">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_Zruu0FXyEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_Zruu0FXyEDmm8L7PqOXGKQ00" key="uuid" value="_Zruu0FXyEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_CfgDUVXzEDmm8L7PqOXGKQ" name="Destroy">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_CfgDUVXzEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_CfgDUVXzEDmm8L7PqOXGKQ00" key="uuid" value="_CfgDUVXzEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <include xmi:id="_UAemwFXzEDmm8L7PqOXGKQ" addition="_Ms8uwVXzEDmm8L7PqOXGKQ" includingCase="_CfgDUVXzEDmm8L7PqOXGKQ">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_UAemwFXzEDmm8L7PqOXGKQ0" source="genmymodel">
+              <details xmi:id="_UAemwFXzEDmm8L7PqOXGKQ00" key="uuid" value="_UAemwFXzEDmm8L7PqOXGKQ"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </include>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_Ms8uwVXzEDmm8L7PqOXGKQ" name="Select building">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_Ms8uwVXzEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_Ms8uwVXzEDmm8L7PqOXGKQ00" key="uuid" value="_Ms8uwVXzEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </packagedElement>
+      <packagedElement xsi:type="uml:UseCase" xmi:id="_f_F7YFhEEDmgQ8r-rlkPkg" name="Hire cleaners">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_f_F7YFhEEDmgQ8r-rlkPkg0" source="genmymodel">
+            <details xmi:id="_f_F7YFhEEDmgQ8r-rlkPkg00" key="uuid" value="_f_F7YFhEEDmgQ8r-rlkPkg"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <generalization xmi:id="_-t81YVhEEDmgQ8r-rlkPkg" general="_O5qv4FXxEDmm8L7PqOXGKQ" specific="_f_F7YFhEEDmgQ8r-rlkPkg">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_-t81YVhEEDmgQ8r-rlkPkg0" source="genmymodel">
+              <details xmi:id="_-t81YVhEEDmgQ8r-rlkPkg00" key="uuid" value="_-t81YVhEEDmgQ8r-rlkPkg"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </generalization>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xsi:type="uml:UseCase" xmi:id="_zHgp0VXrEDm6lI9_1KaNMA" name="Play">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_zHgp0VXrEDm6lI9_1KaNMA0" source="genmymodel">
+          <details xmi:id="_zHgp0VXrEDm6lI9_1KaNMA00" key="uuid" value="_zHgp0VXrEDm6lI9_1KaNMA"/>
+        </eAnnotations>
+      </xmi:Extension>
+      <include xmi:id="_XYER0lXsEDm6lI9_1KaNMA" addition="_bu0JEVW_EDm6lI9_1KaNMA" includingCase="_zHgp0VXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_XYER0lXsEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_XYER0lXsEDm6lI9_1KaNMA00" key="uuid" value="_XYER0lXsEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </include>
+      <include xmi:id="_YaSj0lXsEDm6lI9_1KaNMA" addition="_x0SIYVXgEDm6lI9_1KaNMA" includingCase="_zHgp0VXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_YaSj0lXsEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_YaSj0lXsEDm6lI9_1KaNMA00" key="uuid" value="_YaSj0lXsEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </include>
+      <include xmi:id="_zIRpYFXsEDm6lI9_1KaNMA" addition="_zgpxIVXAEDm6lI9_1KaNMA" includingCase="_zHgp0VXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_zIRpYFXsEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_zIRpYFXsEDm6lI9_1KaNMA00" key="uuid" value="_zIRpYFXsEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </include>
+      <include xmi:id="_SxiZUlXxEDmm8L7PqOXGKQ" addition="_O5qv4FXxEDmm8L7PqOXGKQ" includingCase="_zHgp0VXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_SxiZUlXxEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_SxiZUlXxEDmm8L7PqOXGKQ00" key="uuid" value="_SxiZUlXxEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </include>
+      <include xmi:id="_HyFXQlXzEDmm8L7PqOXGKQ" addition="_CfgDUVXzEDmm8L7PqOXGKQ" includingCase="_zHgp0VXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_HyFXQlXzEDmm8L7PqOXGKQ0" source="genmymodel">
+            <details xmi:id="_HyFXQlXzEDmm8L7PqOXGKQ00" key="uuid" value="_HyFXQlXzEDmm8L7PqOXGKQ"/>
+          </eAnnotations>
+        </xmi:Extension>
+      </include>
+    </packagedElement>
+    <packagedElement xsi:type="uml:Association" xmi:id="_5WxodVXrEDm6lI9_1KaNMA" name="The Player_PLay" memberEnd="_5WxoclXrEDm6lI9_1KaNMA _5WwaUVXrEDm6lI9_1KaNMA" navigableOwnedEnd="_5WwaUVXrEDm6lI9_1KaNMA _5WxoclXrEDm6lI9_1KaNMA">
+      <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+        <eAnnotations xmi:id="_5WxodVXrEDm6lI9_1KaNMA0" source="genmymodel">
+          <details xmi:id="_5WxodVXrEDm6lI9_1KaNMA00" key="uuid" value="_5WxodVXrEDm6lI9_1KaNMA"/>
+        </eAnnotations>
+      </xmi:Extension>
+      <ownedEnd xmi:id="_5WwaUVXrEDm6lI9_1KaNMA" name="the Player" type="_XsbRsFW_EDm6lI9_1KaNMA" owningAssociation="_5WxodVXrEDm6lI9_1KaNMA" association="_5WxodVXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_5WwaUVXrEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_5WwaUVXrEDm6lI9_1KaNMA00" key="uuid" value="_5WwaUVXrEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_5WxocFXrEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_5WxocFXrEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_5WxocFXrEDm6lI9_1KaNMA00" key="uuid" value="_5WxocFXrEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </lowerValue>
+        <upperValue xsi:type="uml:LiteralInteger" xmi:id="_5WxocVXrEDm6lI9_1KaNMA" value="1">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_5WxocVXrEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_5WxocVXrEDm6lI9_1KaNMA00" key="uuid" value="_5WxocVXrEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </upperValue>
+      </ownedEnd>
+      <ownedEnd xmi:id="_5WxoclXrEDm6lI9_1KaNMA" name="pLay" type="_zHgp0VXrEDm6lI9_1KaNMA" owningAssociation="_5WxodVXrEDm6lI9_1KaNMA" association="_5WxodVXrEDm6lI9_1KaNMA">
+        <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+          <eAnnotations xmi:id="_5WxoclXrEDm6lI9_1KaNMA0" source="genmymodel">
+            <details xmi:id="_5WxoclXrEDm6lI9_1KaNMA00" key="uuid" value="_5WxoclXrEDm6lI9_1KaNMA"/>
+          </eAnnotations>
+        </xmi:Extension>
+        <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_5Wxoc1XrEDm6lI9_1KaNMA">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_5Wxoc1XrEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_5Wxoc1XrEDm6lI9_1KaNMA00" key="uuid" value="_5Wxoc1XrEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </lowerValue>
+        <upperValue xsi:type="uml:LiteralInteger" xmi:id="_5WxodFXrEDm6lI9_1KaNMA" value="1">
+          <xmi:Extension extender="http://www.eclipse.org/emf/2002/Ecore">
+            <eAnnotations xmi:id="_5WxodFXrEDm6lI9_1KaNMA0" source="genmymodel">
+              <details xmi:id="_5WxodFXrEDm6lI9_1KaNMA00" key="uuid" value="_5WxodFXrEDm6lI9_1KaNMA"/>
+            </eAnnotations>
+          </xmi:Extension>
+        </upperValue>
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>
